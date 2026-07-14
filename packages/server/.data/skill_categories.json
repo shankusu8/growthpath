@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "认知思维",
+    "sort_order": 1,
+    "description": "逻辑、分析、抽象、学习等认知能力"
+  },
+  {
+    "id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "技术工具",
+    "sort_order": 2,
+    "description": "编程、数据、设计、项目管理等技术能力"
+  },
+  {
+    "id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "人际协作",
+    "sort_order": 3,
+    "description": "沟通、领导、谈判、教学等人际能力"
+  },
+  {
+    "id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "创意表达",
+    "sort_order": 4,
+    "description": "设计、写作、视频、策划等创意能力"
+  },
+  {
+    "id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "执行行动",
+    "sort_order": 5,
+    "description": "时间管理、执行、销售、财务等行动能力"
+  }
+]

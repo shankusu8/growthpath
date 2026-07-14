@@ -1,0 +1,5091 @@
+[
+  {
+    "id": "fffe71a3-aee5-4f3c-9338-592bc969aecb",
+    "assessment_id": "d78b71a3-cb13-47db-866c-b77dd43c57c8",
+    "statement_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "proficiency": 4,
+    "enjoyment": 5
+  },
+  {
+    "id": "04c9be49-551f-4441-8a61-f67f824e6f54",
+    "assessment_id": "b0a1be3f-d248-4caa-a29c-dd1ca324f1fa",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 4,
+    "enjoyment": 5
+  },
+  {
+    "id": "b731c1d8-a5db-4455-acf7-afdc0c9db45c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1b582cbb-0224-4e8e-819a-7dc2dc573f66",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "dd91b2c1-6513-495d-be54-6d89c728de0c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8eb847f7-e356-42d4-9d4b-62ab8d50d2eb",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "928912ba-dcc3-47dd-875d-6dc6d7bbbacc",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "af891ac9-ff3d-4102-b1ce-cef21db147a2",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a4affb94-bbcc-4190-99d3-200012adde3b",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "09caee29-50b8-456e-960d-7656985e435a",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "d0d69b3b-5804-40ae-87cd-0a4ebf2a0eaa",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ff6973cb-f8f0-4b6e-b994-99c065e870d8",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e12336a5-72b0-41bf-8942-e94a7ac03cfe",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a54b37d1-f04c-4270-9349-200c1cd15cba",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "21fe21ef-01a4-4d7e-be16-6018e5f9b27e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7a25d27b-50e1-4607-b788-49c46adfa90e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "35350e02-9bde-4f3f-bd32-a6b06f99f37c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5cd3cd78-0a61-4c20-afab-9dd9f9a9b7e0",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "357804aa-ef98-4d1f-a3b4-edf6dbfca7cc",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "1c3c7c0c-059b-4228-b507-e9f206a0f983",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f20fb626-9c20-45ba-9a84-cc77240fc6c3",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "86c73e0a-6c08-4593-a25b-9dfab81f5d14",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "6721d910-6672-4b86-9371-73f8229f04da",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7adc9c43-dc51-4132-afac-e2c4884d227e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "16eb3d2a-8d55-433f-81b2-d8c7badaf3c1",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "29083e1c-7b8b-4013-968f-1e6427392954",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "58fbcccc-583c-44ef-9ec4-ed0f13615dc6",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ea6781e9-043c-4600-958e-2c8389345726",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "adc9992f-ac41-44de-a2ee-7e8b3bd6255b",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "8172e5aa-20c4-4d0f-be19-628c5099a399",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "c03a5f53-5414-4c01-815d-31d84e4d78e1",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "d8d11ba5-9053-4453-bcff-d38b0297e50f",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a1b57c60-cc12-44bf-925d-143e9c18f1b4",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "0e8b5e1f-f201-4422-abb1-f75d98a22cb8",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "51e3aa0f-a946-4166-be4d-e2e9bb579fe0",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "21f26653-0c8a-43cb-a979-350e70e9bd21",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "4c066fa2-845e-429d-abca-debb959a7889",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "1b8e9564-ff55-4507-8816-5fa542ee814c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "3f3e449e-a750-4298-98fb-9de5d559672f",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "972a7cc1-8d44-434f-90af-be2156739fc9",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "580d4789-3908-4ec3-9048-95f84c6bdf61",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "4eaa2cf4-945c-4b80-9c9e-b62a739ef2b4",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "37a0a5fe-46f9-4f01-a8f2-2b67156e096a",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "73cb59ba-1d34-4e81-a4f6-7823d6928b74",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "a9e3fa0c-3039-45e0-a5bd-5cba5bb34f6e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "6b64a020-6fc8-4240-b278-2e3a7fdd1463",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "3ba3f8d8-632e-40b1-85d3-f2eeb1112ea4",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5b6ba7dd-d0a9-48aa-b7e8-5fd4f3ca6dad",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "77cd11e1-850b-4565-ab80-abf0e5b02465",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "402c05fe-5880-4734-93c6-4a760b3ff01a",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "3e4375ec-150d-4f12-a118-2a3da773d85e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "868759ac-f243-4a7a-a9f8-fc7c7140de73",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "f367063f-479a-4834-a305-8f81bb104026",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "ca086b89-cd1e-43b3-83e8-e222406d5666",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "353ab21f-622f-4916-89a3-e76f5614a3c9",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "35936515-062d-447c-9e94-585c9790613e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "39260204-e409-4064-acd7-af83f3dd8406",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "487d3fb0-8cc3-46b7-8a05-6728a6461881",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "b700f2a0-5029-4571-8071-cfe6db7fb1c4",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6745b56a-732e-4d09-95f5-9c43432920be",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "9fddb000-a77b-456c-bf86-983b8a459842",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "8add7bb6-8b17-4504-917a-c42db2863c07",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "2db68058-a7e5-420d-a76a-b59c569b5dd9",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "f4758e3e-3456-4f6d-b708-cc046a6cee22",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "d7c9c52a-a66e-400d-a16e-b8f37b17e8be",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "599aec88-3465-44e9-82eb-f3b8741f8988",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "bf13b2b4-ae77-4529-bfef-63d99a109f9c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4aa1f69d-a6a5-4db1-8ad6-d44f6de1c21f",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "34f26dcd-8089-4f87-8feb-9ecb829ee8cb",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "352e12f7-6912-4ce6-a5c7-6811584c2868",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "c1b35a7d-58d8-481a-8776-fa9101173cfb",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1b16c0d0-8500-4d7d-9158-8488ace25c32",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7cea9fd9-9153-42b6-befc-e5500555dfb0",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "4dedfb3d-3537-4780-bfdc-b8a3f3477e2d",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c3b86305-9b97-4adc-bbd9-914bafdb5f80",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "47d9a8ee-7bef-41b8-866f-600e55c5bab2",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "30692fe7-6c6c-4e6e-8266-763646518544",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9fd530f3-6497-4bf3-8660-0786a27b9c04",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "496f3999-1fd5-42bd-a387-c5119959fad4",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "53cdd1ab-a870-46cb-b5fd-e3c291fe6143",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e944cd62-21e0-4a6b-95fd-1f9ea0dc0dc6",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "bf69e2bb-9e9a-430f-bf19-b792ba360522",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "20285e82-96aa-4208-9891-8faf5c0d507c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "9e240d94-02b8-4edf-8937-5038bb20f387",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ac3cdf8b-2512-4805-955e-0702444443b3",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "aa86f4be-14f7-4287-b904-422f5d94eb98",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1e167ff5-51c5-4ebd-a507-047c3aeef538",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d1c69642-c045-4b02-875e-efc90b2e316b",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1f31d2d5-fe0f-497d-b366-dc7fa4cf0d2c",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6bc4811d-557b-4d0f-92a3-558060f68096",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8433a5de-3ec8-4bea-a8ad-c3633cdf93b3",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ec1d928d-362c-41ae-a8e9-60f55defb091",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4d8cce80-1f2c-48f8-9c60-3e412bacb744",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "aa9ffe4b-3fb3-4cf8-bece-f20f9108ef80",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6f6a58b8-016f-4d09-961f-191e667dee2b",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "50b4ae15-7874-4250-9940-85cbcdaa0a74",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "273d2bc1-3bb5-47ff-9303-3dfe0574a253",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7470ea3e-36dd-4e13-a84d-843f707a1cbd",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "9c92b473-ad4b-4b5e-b812-185f35addc79",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "81318154-985e-4d80-a02f-a3afbb047363",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "69619840-1cac-45b7-90e3-bda8fae82f1e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "00fea715-598d-4433-8a5c-f2db5672c36f",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "44a02e0c-8b1b-4168-93fb-2354d6f5c8d0",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "6bab02fd-ec96-4ac0-8a0a-e1f92adfcc53",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "5822ba7a-4097-4616-8e1c-f8f6cc9603a6",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "fc4be3fb-c45f-4936-a108-271f4663de70",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "f5951e7b-bc64-42b9-a09b-883f08c71500",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "46baa663-e750-4e07-9c51-e5d51d6b84cd",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a23a22f3-8e09-40ce-ab23-c6b0094c2ea5",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6dc55044-892f-4ea9-99b4-8da04a02574d",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b6aa3326-06b7-4651-8fa9-0e34480be959",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "30059c4b-0efb-4d87-850a-ee08a6199bde",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "0cc69cb2-82c5-4429-ba3b-b42a8aa0bb85",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "bf17c272-2a7d-4317-af64-d18efb91421a",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "2b7dc276-f3df-48b1-96d6-57a6bfe09151",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "99f3dcee-8316-4c41-9d0a-31ca6efe7927",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "8acab522-d372-4263-9bfb-45cac41455f9",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c055141a-2271-489b-8b7c-35519beb69b8",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "2e9e056a-bfff-49f3-9772-ea0dd95647a3",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "f37765fc-3bae-40ad-8ebe-6050e8113c23",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b8aa1d4c-bce8-43c1-9f0a-d0a638a63090",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "34cfcfbb-5aaa-4d0a-a3b6-97dc307a544e",
+    "assessment_id": "f3cb3517-2cda-4bc3-97e2-a03b80609cbd",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "f1daa577-73e8-4b67-b0f8-d2a5bc4c0322",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "03e4ade7-b231-497c-99a4-bdd021d7f086",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "7d6af0e2-d019-4ba5-a04f-d7ada78ed4bb",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "9ad15d81-c287-44ac-9f71-bb154b7a30fe",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "302d37d1-6a91-488e-8ed0-6fb4e7619032",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "f2b75c8a-1009-4191-9c5a-c944383f8006",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "26478b5e-13bc-438e-ba63-efba3690ddab",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "43f0cdf6-11fc-488c-927b-0b05d18a7584",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "96e20e18-98aa-43f6-a839-24d7e8907322",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "8a66343c-94b6-4a85-bd8c-51853315477d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "36c5b2f6-03c8-4886-9409-feea524b3130",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "24f87f36-d51a-4bf9-a3f9-6a54e8d25387",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3f98bce9-6a73-4796-9fdf-33e948c2c8d7",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "2182255b-2a3b-4d62-92d3-c60a3489c8f0",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a45931c0-d9b4-48f5-a512-34ae56acacaf",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4ed0bff2-adb5-4d0a-9d65-7e57f58189ee",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "78dfc362-2aeb-42d1-acca-153f762e8dfe",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "5c212db1-9ce9-4f20-8fb3-1a3f326e864d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "499872ae-68d7-42d2-af9e-0de08f592901",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a0e012e6-d98d-489f-b4f9-d65ec2c881a2",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "f4d55708-7560-40e8-8e86-e334c23ac21f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "fa3be918-60f8-4dbd-bb16-c78dbce946e8",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "cce14bf2-9fcd-4a71-a43f-7c8e7324de04",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "03c35c26-9f33-4c02-ae80-4c70aede0d29",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "86ab1920-e808-4416-86fc-cfe471a2004d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9662730f-35c5-4677-a6f6-440756a93156",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "2c9a10d1-de8e-486e-b60f-fde626ec1cdc",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "dac985e9-bed7-4df3-bb73-844bc439d7b7",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8af6b2eb-71b0-4bf5-ab8f-0bf0c75e6c6b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "683e3d3e-4b62-4210-a588-93e286c45b81",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "eb5b3b53-50d9-4c9e-9ceb-852f85509210",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "959af1ae-29bb-4c07-9c80-ed87e3649d33",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3cca61f3-e36a-425a-bbff-8142182e91c2",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8234b638-b16a-4b0b-a038-0fbb08d1f181",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "0c5f2666-824d-445c-a209-5f35910d90d5",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9181c385-13e4-49ee-a055-e2b9ae0f05ab",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d812c585-d17e-4f6e-a103-fe8719dcadbb",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ca84a055-864b-42af-ae25-f790a7a174a0",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "93c23399-132f-4696-bb43-edc68f2ddeec",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "301b7308-8069-411e-85f0-49b2d4f11a5f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7b71970d-b86c-4379-812b-2db81a525195",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5f7fa4bc-05f1-4efb-951f-987915d9600d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bc8ee5fd-5c49-41eb-acfe-77199316fc2e",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "16ba2c53-062c-4409-8283-32dc379b5247",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "820bcf51-d9a2-4432-8eac-a46047c08967",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "31d0ec84-ba14-4e73-bc47-692cd0c30179",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "03dfbf36-3408-488a-8d44-0621a29a6d27",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "341d6821-06fb-4a77-aa3a-3b1cb5e4ac90",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "9dadba56-c5cd-4675-87ae-3e303778e21c",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "b15f1134-2293-4da1-8857-9684e5acd8af",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "56e62f76-c84f-4302-abe0-44ef8d513d51",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "df749339-6a11-4a3e-b6ec-48cfb6824296",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "347dafb8-ee45-4a15-814d-47c065a5e46a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "6d2e756b-2369-4ada-8efd-b8341142c93a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "6d54e78f-cb48-4781-a3c8-48db07f44db8",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "bd09683d-d124-4412-b826-7476cc3a5689",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d52424f9-5b1a-4658-a88a-f1a153be583b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "adc1d6b4-f1bf-4e05-955c-515a351c0e52",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "57fe5e56-a179-469a-95dc-86b86de35300",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "664bd0a5-5587-40a0-b6ff-ecb7dc0af94b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "579c30f1-6ebd-400f-ab0b-1efe5cb58c6f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "c37bd1a4-d7ad-41e1-88a0-1b26f6b1384f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b4774e95-1e7e-4640-8093-062f0314fb55",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e8b0e4ca-124b-4d9c-947b-0a5f122949fc",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1feee40f-336c-476e-9c52-fb1bb4b9fc64",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d330280d-773c-4851-9ce9-a9f6d9f4b44a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "e758fabb-fdf3-4430-8f1e-767fcc87873b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "494ff7eb-a172-4448-bb6e-cf6c4e6398ca",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e3c911bf-b4e2-49cb-a30a-c2f888e69510",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "e8fe0027-83e1-4c4d-854f-180cb351d80a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "8f1f99e4-2f2a-401b-b47a-a048638ac0d0",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d3059bdf-f7f1-4e50-8d74-7ab81b1f97d4",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "7f6206ed-afff-46f4-a8a1-93047d4c5985",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "576a9413-0e46-4a65-8f0e-6faefc3e6274",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "889b2fa4-35ab-4aa7-98c2-005dd8130c0d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "bc0aedac-887f-4525-bcfb-02fab215898f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "573c4664-688b-4c60-8f9a-7bf047b7305f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "96fade32-e371-4f02-9d40-aa29de8657de",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "66e00d33-42b0-4c4b-b46e-56dc5587a17b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "470a32f6-7805-4d4b-bfc3-91fe83af1a40",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a8477023-a052-404c-aa7a-b6a5be13b4b8",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "019cabf6-2318-496d-978d-5a259054f566",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c0d4737c-072c-4bb2-9a40-aba8bb6820fd",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "da5f48c0-9cf9-4ca0-898d-a4df31bbc6d5",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "f39251bb-e6b3-4fc3-8d2c-23d1a1dc93e4",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d1491c4d-3250-45f3-a49c-cbd131483f1d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "26b957b5-1f5e-4a0c-9fcc-6b3ecb8866f0",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3df3bb6c-cc29-4c00-b55b-2e00846e1d29",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "80b57d68-d980-4fc2-9875-28ac0a5fd97d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "0cb177c3-7aea-48e6-a5ec-4e7348c2d349",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "caea8f20-712e-473f-8a0a-0a0f5d2d1c7c",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "c6dcdf3a-80a9-4c06-90d7-d6cc9e47f7ce",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "68ca86ad-263a-406a-9352-a6a00e7d5d7f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "d039ecb3-0952-46f7-bcad-0886a750cf89",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a1511363-095b-4766-91c7-c40d6cf9a994",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "2a1c0a7d-9dbf-4a47-b543-e945e4224581",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d5df77c7-6033-4ff4-8888-de343abc7677",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "9417b87a-2122-4cb7-a184-07f22dfe6f10",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "0e0a13c8-72e7-4568-a5a6-a4c5bc2f2ca2",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "61223c02-1f80-495a-b5a8-fa377ea4be3f",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a07c11cc-5596-492b-8e62-513e5d30f099",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "18566c4d-9a59-4300-a880-0db419acd1ed",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "1a99c957-2fdc-4561-851f-301f4ee96928",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "ae80744b-6cbb-45ab-a4e5-9ebcb390d3c5",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "db92b6f6-75a9-4497-890d-3975400a846d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5e8e82ec-a8b3-472d-9e46-d898017b7a38",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "91ef1745-ce47-4ac6-8294-6fd5f75847f9",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "2c3a6218-2d50-40a6-ae4e-c0811dfbf37e",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "5cd5f71d-510e-4ac7-be91-06e3e978ce71",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "346a9580-405f-4b1e-a288-b7d4cd864583",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "0b73a398-7212-4a8e-8066-bd9c1dab170a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "0336e709-82d4-4e67-948f-aa8a54c92c9b",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "9f31aa1b-5ffb-4451-952f-6858009e8a90",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b40d0b62-fa49-4450-9346-8fd9b43926bb",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "196c3c0b-c2cd-4b73-b8ec-cd6736cd3c96",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "b26ae35f-581a-4681-8396-ecd596a9185a",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "bee2ef80-f149-46be-a24d-89e65fcc2626",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "20b0eaec-5408-41cf-a3a7-10e9353e81f4",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "a86ec3d4-5bc0-4ae0-ac94-73039e50b331",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "7906025d-38ac-4a3c-ac13-4802cff2d14d",
+    "assessment_id": "fd2190ed-0a60-4683-b2ad-eec7f9414b4d",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "da66b9cf-29ec-45bc-9442-6ed51ec264a2",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "e6d44844-8c90-48fd-9390-b964d8d67868",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "58c37c5d-022a-4937-bdc1-cb541a7ee323",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b6f23e9f-1192-47a1-b360-8dd0a04f65f0",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "c58b70bc-5532-49ce-962a-be98d7326f85",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "2418b692-728c-41c4-af75-4067e71cd625",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7fcc33d5-8f64-4bee-84c5-8ff495b53d44",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ca9af5cf-4d44-4b42-8de4-8bbef06e60f9",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7dd8b8be-728d-4259-82b9-b01026567bab",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "90938a11-e4f1-4f43-aeb8-5bd907080348",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "93f8d03d-2f05-47a6-abbf-9bd6105d131d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "dc319490-a3a7-45b7-98c8-7ca6d68edd82",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "438c60ee-1e5a-46d2-bc75-553487058762",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "3cffb4b2-adf2-4953-b06a-c035fd39654a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "70c99054-008d-4486-af5b-9722090199ac",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "100fc61b-03e5-42b2-a64c-ad79a98c89db",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "db809579-8de3-4033-b8eb-318c2bb95903",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "80efcf05-4231-4bfe-a24b-980c5a061158",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "99fed4e9-1651-4052-a9b7-ad52776401be",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "500464a4-8f19-478d-9d43-5ca9ba4bf4f1",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "96b9ecac-9cb6-4bc1-b532-60b1340f523f",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a2267362-2cd0-4770-9541-592d6f9fd3d0",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b67abf60-e694-4f72-bd55-79184a930c9d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8829225b-b731-468a-a3ce-2520d62c4e2c",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "667da780-9f2b-4ce5-aa09-9fd104387d24",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "639beba0-920f-4b4c-8275-19ca8ba4df7e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "e3796003-4378-443b-a096-8353dde41823",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bae41dc4-2499-4d6d-a8a2-f2730a60773d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e447fec2-70c0-455b-904f-41344c649b5d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "805ae0bd-1833-47d7-8079-55e0cebdd27b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "36183024-577e-42f9-ab77-cc71aa27de8a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "287e6b33-3480-4b08-9e1d-529169dfb162",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "2777fc21-0c03-4b74-8db7-7d707ec78da7",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "a79e9f93-e905-47dd-bd56-f081e951946e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ca8d7200-4f5b-4022-810b-3f47aded86f7",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "16bae2dc-fae2-45d7-8a34-1081057d665e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "4ee9be5f-654a-4ffd-8a5f-98f9a3c76e7b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "0da13450-2105-410a-84f4-722176991a3b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f5020afe-0f32-467e-873d-f0d1fd11e23b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "6e615bcf-da6f-47fa-a49b-b661a3797c52",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d8362a16-ba5f-4bdb-99cd-cc8260e7beb0",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7e2db2e3-1f52-41c5-ae93-ea03da9dd2af",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "f2107c98-e718-48b3-8029-0a7b2a4b263d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "aaad4a44-02a2-4df5-9fa1-bd203898b97d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "3a2ebf67-f838-4b67-b673-1179a210025e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ae894490-0a5f-4b58-9afe-fd3392fa1ab2",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d40b5a10-6e62-4bb0-a956-5def34886b92",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "d7bfb28c-e361-4750-a037-0e663d999f40",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "88d56fe0-2c9d-4c2c-8c7d-2b6bfd99b2ba",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1e51558e-b6ca-48bb-82d8-4833c535cdc8",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "59419346-5176-487c-8d1a-b72857228fbd",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "dd04d52f-f9c6-4d44-ad4f-28a79f043f9e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "207e6cc4-a9bc-48b0-b3bf-b1738c7f72cc",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "24d3f21d-ad63-413f-a4ef-f8fa714a08df",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "462638dc-e511-4d83-abdf-de44470dae9a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "68ccd2d6-e5bb-42ea-bd26-fb650848b558",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "cbf214ce-d6c9-44c9-8f7f-a80a4c07024e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ab7f1ced-d27a-4df0-858c-99ea1ea1f9c6",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "bb511a0d-f2f8-4a87-a605-f9fedae42491",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a4d2ef78-4991-415a-9b78-f60c6212f3d1",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7ac8a10c-68cc-4304-a0cb-c7e776e56fa9",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5d01775b-21ee-412e-8c5d-0487eac4d88b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "24a2fcc5-3626-45eb-8c86-8c337a57ab3b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "afebbb83-e9c6-47f8-a865-2e5604d0fcf7",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "90fbd6aa-2939-4bb8-9e95-6052c04d0363",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9994c109-1ca7-4a30-a406-aa7b2678f56e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "acaf0e71-02c2-40e5-8b70-64dc35769dcb",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "108a189c-846b-413a-baa6-adb1475ab276",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "427f7dac-4a89-4016-b18f-21a9c0cf9a2f",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "c1f374e6-c9d3-4fb5-a4cb-7f6f1ae88c9b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "24b1b4ab-bcb2-470d-af79-cb4e0670789d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "aef7cddc-7368-4756-a0f6-2a399fc5a28b",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "36ae7954-15b9-46b3-9597-cbe8221ec2f2",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e99d7801-cbcc-4a78-a18b-b0b06baae99e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "07d1fa5a-4632-4c1c-bd22-bc25b7927fa0",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "87a77c16-85fc-45e6-9555-4a192beb63c3",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "0cac596c-f196-45d3-970a-d2aba47a1526",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "808d295c-b50a-4b4c-9542-1d838169ffdb",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "9eb79f57-20cc-4940-9472-97c113a51b70",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "103da846-4a7b-441a-bc97-f1d98e781cbd",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "935136b0-7fb9-4fbc-9fa3-f5bf5f9ac3f4",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "ffe65788-74c3-426b-bf3a-b775de5e54e3",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "a8363a32-3786-4ed8-9bfd-1e887a362599",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "d0cea943-a74c-4db9-841b-ce0dae52d151",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "c3b4889f-9a39-41e6-a3c2-9570d7394c34",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "0d3e7be8-e259-4261-b012-e5068265e5b6",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7a30af91-08c9-450c-af66-e71f95d0fc46",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "4ad1bd60-e420-4849-b24b-57ed547b2370",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7f9814fb-07de-4f20-9c1d-9c6350b709f4",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "0966a3a8-22b4-47dd-8e6f-e6d86e464893",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5c5b8531-7ab8-48b8-9d2c-97bfa06f0d7a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7d208a19-70b3-4dd3-b742-836286e59123",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c4ba8f51-0f2d-4898-9144-d6992e92305d",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f861b905-691c-4be7-b981-18b41ea6e730",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "99a3bc29-ab9c-497e-88c9-28380264da59",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e1d27ff1-9b2d-40ba-a3bd-ef8d91e90826",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "2e22c54e-dacb-4c6e-8262-4ebd18ab1d56",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bed07b91-37b9-476b-8157-aac0181c95aa",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "0cf8d578-79ec-4ebb-95a4-a3639b3f00e1",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ecd5894d-97ed-47a3-94b2-b27ecf05e6b8",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c44b0c24-f144-462f-9d2c-17be384cff43",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "92c71a46-fcc2-4074-8c81-749417ff4c3c",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "7bb4b6de-c068-49ef-85e0-490cd81cece8",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e28a42ab-1511-4f6e-82c9-e8b40ff9edc0",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "4f236767-62f7-4bbd-8686-38b8df47fd16",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9db7cb5e-cd46-41b7-a1ee-d1d900ecc078",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1d588e80-251a-4819-a99f-f7d1c162bcd2",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3a1e6cfa-ba4d-4814-b3d1-99998beb5f9a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "288f14ee-2f9c-4231-8ca1-852dffbad303",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "7b9903ec-ede0-446e-868c-47cd90b154d4",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "87b1556f-b2ee-4a36-ae73-4446d407babf",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "f84e74a6-fbc6-4d18-aa4d-405ceb5a1cb2",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "f4122c32-5b81-4263-9f26-31fa97f6a79e",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b6d7f008-ad01-41cd-9085-18a492b5eda7",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1daba8eb-858d-4098-bbdf-283e5900743f",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e118c579-8a56-4cc8-9cb7-5059442bd18a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "60a07a20-a80a-4bd0-8883-32208f60919a",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "753ed732-ad0a-4cb4-b293-544ff90f1599",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "1d650eba-1561-4701-930f-01a51f0b1913",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "954b733d-acfc-4f15-8a6a-11e350042c11",
+    "assessment_id": "e8157cbc-1292-4a6b-a103-84bd912b48bd",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a071f2e3-66ca-4223-b2f1-57187cc1a789",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d992d6ee-3c3e-4822-b1c4-2592a9158ffa",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c80906e2-6518-42eb-9ac8-517905b7f4db",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f5667ace-477a-4804-a936-a510f52aca81",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "e9a2d0c4-3d5e-4c10-89c5-1b14e5fab0d7",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9034a61e-37db-4eaa-b928-e61e0c21a334",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "42a6d79e-8c09-498c-932d-14a1c262bd59",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "d2495636-e4a9-4a90-879e-72bb6e99de7d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "befaae60-4c16-4328-bd74-ab2663c98ed6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "8f09ecc2-607e-48fb-b2cd-c2492029678a",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "33a03cb9-2b3e-4e5f-9e55-d9b070da2004",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "925be594-85d4-4608-b4c5-27f4dd56894e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "0ffeb587-ff8f-43d5-bee8-20b252d7acfd",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f440b79f-3a48-4b29-b5ef-3d91214e6fb3",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "bbf15053-137d-4569-9013-502a2ec915f4",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a1d0dec8-19d8-4a82-831c-9d7c852fe7f4",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "20a40cbc-c2db-44b7-ae38-9e4426ddd365",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "0bdcfa5f-cb26-49e6-9f9e-529939ac168b",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "67a40bff-66bb-47c0-9337-77034ce2d1c2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "5b173bf4-aed4-407d-8703-4c4f107d6afb",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "18a93f04-65a4-4a23-9449-127c4edb8297",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "740e4a87-9462-4192-a903-ed458ca36eac",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "a3de1eec-3bcf-45bc-9c5d-0c8fb7d86f99",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "ff07ed24-8e2b-4793-bab5-64d2b9eabf94",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "37e6a64d-2b45-4355-89e9-00f893ad93c2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "355d9e4c-b090-4f81-a3a1-6e41d9c0da0d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "3235218a-155d-4bce-a1be-3e6923502014",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "21f24d8e-bc5e-48ae-b12f-ce907efcce04",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f5f6261f-d38e-48a5-9721-22b74cf03084",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "00537508-e9d5-4a7b-b50e-7d19c246500f",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "43ba356b-8d41-4d8c-bcda-a9c08102650a",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "24de7622-cfaf-4261-acc1-2a0d917ae9f9",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "27cb1a14-ef3f-42c3-a4ce-407cb49bf7e6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "70267eb3-9f1e-47b5-bf9a-ae3933268a32",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "8f23be9c-5509-4095-ba34-0a38773bf7cc",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ae025d98-9cd1-4877-81e7-d686ed7767d8",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "cdf96f59-d316-4e29-a071-42593579a766",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "302982be-1055-42f6-9581-5dd61d7ec1e9",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "15979b9f-d9f1-4771-aac8-f6b0ae6c07cc",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1af6375f-d193-43ed-aab2-fc17bf3a64a8",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d7097686-71aa-4da4-b49c-14fdf45c0038",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "fc7b5adf-e56a-4864-9a83-d08cd7cd659e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c77405a2-ff74-404e-9416-794076a978ad",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "ed2a1b2d-66a3-4245-b0e1-012dabf4e3c9",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "db177cb7-e162-41aa-80cf-6542a9e045f6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "06eac819-673e-4334-98a3-6443aa02925e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "e22fe522-ca47-4f8d-a3fa-a9f0a9b6b4a6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "fefcc709-d1d7-4cf7-98e9-bfa0f0000fa5",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "bf194b4d-f19d-457c-8252-69eebb63f7d0",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "27a77fc5-655e-432f-9e06-07ef8bddad03",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4be88739-e3fb-40e0-9973-f9dfd748d024",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "ba2245cf-127e-49e9-a530-1088fb0f248f",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "375c6556-bf7e-4e44-b32d-4d2eadb83cf7",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "164def80-b423-4328-8878-11e708d085b1",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "bcc7077d-5215-4c74-86d9-2eda0124553c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5296dbfb-9906-451e-b4e5-851f6e2ae79d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "88a38053-fc62-4b89-9538-67e5cd094260",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3f125393-94c3-4c61-bb4e-baefe16faaf2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "3074ce76-1a17-43ab-a952-dcbc7986dda2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "99e83f6e-03ce-4893-8ecc-04b55b3d8a1e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c92f8a28-a0c9-4da6-9dd3-0fe4ba39d7a6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "f6e8976f-d1d4-4967-ae73-e3c6aa65ac0c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "1d374c20-a4b3-4339-857b-6811e81f16fc",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b02dc9a4-3926-4343-a9bb-c7e89aabef1b",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a8046701-1bdd-4864-aa4a-b6983175fc65",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "6e20ee8a-0d1b-477c-a8a1-5eb64892c491",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7cfabbd2-d804-432f-8041-39b4834cd751",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "79d72efb-de41-49d1-8707-b6a6ce3311f8",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "cca44230-ee34-4ff5-9252-e2ad82dabba8",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "d75fbb74-05f0-4f8e-a046-05a06a7ba168",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5c6e7acd-45aa-4041-9593-116ff60f49c6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "0c24c38a-58d7-4aae-8685-696f57077728",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c1796eb4-7cd3-4023-93da-fca901db87cd",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "d07418ca-8b1a-4f51-9286-2c501c23298c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a7633e27-6f72-4103-8dd8-828fc2b615d9",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7a42a722-3290-4d4f-ae0b-a633da4aadb1",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "64d3766d-e6e0-425d-95eb-104389d38048",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3a8f19f0-59a1-4871-8d02-83a092028240",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "9d9a5fb8-9d0c-49fa-99c1-472a25e64180",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "828bd702-dbee-4fce-926c-4df62d992d7c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "395c7801-32e4-4467-af8f-06dbbdd4305c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "7f8ed3eb-53af-447b-8301-c4bf21d15dc6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "2acf0f99-d7df-43d5-add9-069232a94fc5",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "aee30592-9715-40d1-9942-a359d1df1b05",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "acde82ab-7d9c-403a-9571-69206b4522ce",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "083047d9-88b0-42e9-8d54-da61e9382334",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5b37d105-42be-4a52-8f88-200e286269c0",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "0463131a-972e-4b21-bcd7-0e0748f83c4d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "809c943f-860f-4b95-b333-d20988fa161b",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1c0bc3bf-9b25-4ff3-bc8b-0255c0121d24",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5f4c34c7-ec6d-4c5f-9381-eec1b0cb8e41",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5f336f0a-077d-4046-aff7-fd1e3e27b3e5",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c9c9e6a1-7e02-4cdd-8013-18c2fbb19fda",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "0167d3d5-f674-48e1-809f-3679b1d33786",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "45cf015a-03bf-40ba-b63e-871ee94fafe8",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "dd24c724-fdc1-46b8-bacb-8936452f6006",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "b70622ab-a356-457d-b836-c6cafaffbfa2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bf7368f6-7d06-48cd-b678-05478f830f53",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "083083a9-d1dd-4720-9574-3e61bad51be3",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "fcb8fa4c-8e54-4f1b-8a4c-22aaff405e58",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4792f729-e415-4575-84ab-c39871d28402",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "3a0b3a83-6e3b-4ca0-90fd-ddda974051f0",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "2b1a37a0-93d3-4239-b365-85563ffdb3f1",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e6b0cb92-d02b-460f-8b24-71756dc99d61",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "0f9b1984-7059-4d37-9557-d018860166cc",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "b832b043-858c-4c68-8c21-c8a98e9f3d3d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "2a43422b-abc2-464e-a200-fec83c3ce47e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "c3ebcdcc-3599-4472-8710-dfbfbb6f27b6",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7d988dbf-4efe-4b06-9f97-534a66ff01f4",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "33636899-25f2-4f25-b8eb-955f8ba57d9d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c2ee8b17-f069-4bd6-a7b6-9e800ffe290b",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "3750a9eb-76c0-4dc7-b38e-62a6b8dfef0a",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bba11ce2-b34d-4ec2-9f01-5b79a34e7b7c",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e8001888-6885-481a-b3ad-6b06e4bd6bac",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "989cb182-bfac-419f-89be-ae44b8d78060",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "65d3de8d-6cf6-4b9d-9975-0cbde60a7573",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d28e745c-baf5-4590-9378-6b2a5fb9b254",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ddfebe85-737b-435e-b198-4d14b5bf032e",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "904e7080-1423-493d-8f1d-7bf55fd212e2",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "efd84cb9-7f0a-4a91-8a49-2a1fb1594a4d",
+    "assessment_id": "ae7bf6ad-50b4-47ca-b9d4-8ff725a99fa6",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "50380c6f-d264-41ff-9cb0-cf27419395f0",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "fdeb3d0c-a22e-4137-886a-a502b6f5f8b4",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "eb35c2ef-6549-40cf-90b7-c0a87f174440",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "2775a896-e1e3-439a-982c-d39f486d0013",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "7683d4c1-fe1d-4392-a487-3f3412491b4f",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "495539e8-cacc-4b1a-8946-5d2301601c49",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "bffc76ac-e71a-46cc-a694-8442dc015c02",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b116b746-f1da-43be-9fe4-75e7399cbb61",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "6668194a-2dc8-4e56-ae41-ba8014edb45a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "c9b18a62-3132-4b04-ab95-9c130fde021d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "cecd5e08-e158-4d09-8f78-a2361bf95bda",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a9683d98-37a7-4101-9a99-7c5e1935546f",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "caffcd87-832f-4785-9f8c-998df7098def",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f6bc3f02-ae0f-4316-aaef-4731ceda0149",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "35994293-0ef9-42b5-a47e-f0f9295c3245",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ab4f6cb4-2f36-494d-baf0-403cf2968975",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "63faeec9-6f2e-4b74-b7cd-0e5eb0df3b98",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "5426eb01-236b-4a55-b078-be7eb5df1e4c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "661d8eef-4304-472c-96a1-fcfc97d9a98a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "66d85291-ce51-4fc5-bfec-d13755604c41",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "406945c3-19ad-41b9-bb0b-4d08e370ae46",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "fe1b392a-41c4-439c-a990-8b123cae070e",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "9ee063ad-658e-4a6b-8017-15d48ff9342e",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "cf33270b-ac4e-4316-b986-1f3e8e52aeee",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "cca0a7b9-2899-4ef3-ba5d-4d5998138f21",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "91b8c96d-ab3e-4300-8152-34cc91cdb3f6",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "44ca3b55-c3e7-421c-8e69-f6a31f734414",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "4449fced-df43-4b58-97cf-0239c381b8c0",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "ccc9ab64-2fcc-44da-9b31-7d9b75dfb659",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "694c3152-aa6f-45b1-96a2-568adfa8037a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "87fe1e9b-562b-4321-9846-4fc12713e36c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "dea9618f-9565-4c10-9fdc-c5432a993b12",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "41d8f824-a98d-4486-993e-bf6b864c5869",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "08e5c0a2-5bb3-4820-94ba-97560308d6ad",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "23feeb07-ddf9-4e2c-918f-0c2f6ed894db",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "61810cdd-85d8-4485-8e92-7bc39472243e",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "25bca481-fc39-4979-b884-a83254dfd3c5",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "293696f8-b5ee-4b8e-91dc-2d8b5e3ff8df",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b63b32ac-f982-4bee-a550-85a21cc5d685",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ff0e51f7-c9f2-4420-a721-8e75dbb35642",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "069f9ccf-f84c-4082-b771-a67b83e1f8e0",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "df27aa0c-f493-4dd6-878f-e3fe8ce82bcb",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "107371c5-8332-4ee7-88cc-3f1613ae87c7",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "6fa57213-2342-4ed1-8ebe-ca18282a58c5",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "cb2ed38d-340c-4fb1-a663-78873689392e",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "bc5224df-c01c-4992-80bd-95cd95e90eba",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "2589a745-b82d-4384-ad46-52c8efb92774",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "07dbb9ba-abf7-47de-bb99-d8c1cdfca82b",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "98268783-a4c6-4207-8687-5db079fac56c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "7abb55e0-325b-4e70-a654-4e896eed2f2d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9e3466b3-1c83-47b4-bfa2-a3451145587f",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "6a28d418-3107-4675-8250-8d82902cac8b",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "410a29ff-8207-41b2-b3cf-caf90d52c3a1",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "4083523c-d48b-46f6-aa71-11cea3233c5d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "b3fa8864-727c-4dae-99f0-105a5c118a67",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a7522481-3b40-4eaa-bd6f-d99c3bb4cc14",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "bd211684-a973-4af7-be13-27a34459094d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "88a6f9b0-5467-44d9-82aa-37217085bc85",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "245ab88b-09f0-44d0-8314-6584d1bf4f9a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "25c34480-4926-46b5-930a-2cf8e877df67",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "db55784b-8c50-4ae0-b23d-6534819daa08",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "ecf2b2f2-2069-4bdd-ae1c-357cbac8b9de",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b420e6ca-31da-4343-8d4c-b773bd6808ba",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "07fab4f9-b99d-4a91-960e-4d1f0e7168ea",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "adf53fa5-eb4f-402f-a2c7-bef8b13a0cbc",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "180fb5bc-15bb-4277-8362-7625ea6b323a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1b7de17a-ee91-4b2c-b0ba-07a3ba153b52",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ed290baa-928d-471a-b6f3-4f9da706b390",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "14d8ceb4-b264-426d-a4b6-28f762d3edd3",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "cd20076a-19a3-4615-8c49-2d0bf56011d1",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "cceed381-bec3-40d4-b2ef-029017cd7c92",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "db535c72-97f0-46aa-b013-bfa15772ffcd",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "e1884294-e5b0-4a5f-814f-3001edd15804",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "b1f999f6-9b99-49f8-978e-bc38f76e69c2",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ff396b00-ef21-4986-ab54-5a6322929bdd",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "58a3ed20-67a1-443e-97fe-565335856d3a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5f99bc87-de4a-4fca-b7ac-2f65c69720b4",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "fe081348-0850-4d37-af12-5045ed6d007c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7f478c14-d34a-448f-bc36-8deaf44aba54",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "2935b03a-d7b0-464e-b6af-2ca1c75baf22",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9f52f302-43ff-46d4-a5e7-fbd9a835544c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "68a399d8-f511-4b43-9886-53e227e6b723",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "82e054dc-17b0-4d25-8fc6-16c38b806e07",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "01dac04c-7632-48e2-aa9a-f51dc0256d43",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "9bb41e77-eace-493d-9dcc-5dfb1e7eaaba",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ab16c4b7-a6e9-40e1-af07-e5689c4c116c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "f7329aba-11d4-4818-a902-5a35402c141c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "533cfbf6-2b6d-49db-a492-2520c26a5521",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "1a2d1890-9e63-48c2-8240-fdbcba7b3dae",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "35b230c3-4177-4aaa-923c-74e85ff2150a",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5240e53d-96ec-4099-82d1-2343e3e00386",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "19519503-7fbd-4e83-82a3-05ab38c32ee9",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "3a67e640-8452-4763-9911-8d772692c82d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "c550a070-243d-44e8-b034-50eac4923475",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "0767f8f0-b868-4d41-9198-67fcdda27414",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a8daeffa-3e95-4184-b43f-54e4ef8a1fd6",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "683a1d45-f8fb-43cd-894c-1ae495818c74",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "69add6b4-6161-4c03-84ec-2828b132908d",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "59c9d7c4-3b02-46bd-8dcb-9c1c07a3ca31",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "b27532a9-a59d-4131-a9d3-4b1a1bc468f7",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "2bb51783-b4a1-41cd-abbe-c1664e429798",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a89f2033-ca50-41f8-9390-3d0f0e0c7ee0",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "93220806-692c-401b-9b97-f1644936f816",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e1a3adbf-a91e-4ea5-a43a-3c41d149477b",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "3f164350-2328-47c9-8c34-851e33314e45",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "4e0bf3df-8bb7-46e6-8c2e-eea7b29c2974",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "a2ba82ac-01d0-4608-8d67-5bd6bc19a06b",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "a58ead4e-e698-4350-bfd8-37d20c645ae8",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "2e4aa70b-94d6-40a1-9596-e0bdc0a11173",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "fa9ffc11-3b12-45da-8d68-b56c26702825",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "3d88c866-4623-4180-b0b6-bd0720dc1478",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "88607673-76ae-46b5-b261-4ee2e13c7b92",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ecef5876-a4a3-415b-b6d3-ec9584a12baf",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "05f457f0-76b1-40c2-87d1-8c91f9256d0f",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "7ed23106-1866-460b-89af-d591835e4537",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e293098a-c895-4f9d-b026-27432e5ebca9",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "c12f8bdb-58ff-4ecd-b6a9-e084641e5034",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "88cd8b7e-ed74-4b65-aca4-892fb9d808fc",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "56c5f954-d063-4a69-ba07-9a163f98fce4",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "6ab041f8-e0bd-488d-aa5b-62c2cc3e500c",
+    "assessment_id": "b6f4de41-09e8-4b4b-8a0b-970d0493633d",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "fafce5c3-298e-4662-8ed3-2f7f79a184e0",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "04b1f00e-e796-4f4a-b376-e8ea036c7600",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "37d8f852-b073-44a2-8248-df56a7196892",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "a184b1e7-4172-4055-9677-fbeba3b21118",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "f6039263-b263-4885-b747-d8d938adef47",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "60dbf9c1-1e08-4df6-a2b0-71d6aa5369a8",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "60c3ae9d-c7dc-4749-9d85-6ceca10eb6c7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ac8efaeb-c92e-4796-826b-979fc612bb31",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "21f2ccde-4f0a-4b3d-aba4-7fcce11fdfe8",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "e4f2cefe-8c63-48bd-8a18-82a0878725b8",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c6747509-2993-4c09-aed3-d2d2e4ad4278",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "89401713-b578-4b5d-bb56-f1b3bec33a88",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "1a2392af-1de0-4a08-bd96-05657dba4f22",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "f2c900cc-5696-4955-82a0-becc31cb40be",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "154c74fd-6244-4f8c-be9e-237af76e661f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "84c588b0-5767-443c-a5cd-ac361500ba50",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "e7dbd79e-7bdd-4d01-b9d3-a8d68d14f6da",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b0c9e18c-8161-4d84-bf3c-635519cd91b5",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "48d19e1a-dd1b-41a8-869a-fc8a394d19b8",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "16fb89e1-8e96-4c4e-940b-f0fb47f74c11",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "9d0756bc-9b42-4136-9604-db7d92a085c8",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "d2f2330e-8de7-402d-b15a-0c769b6485e9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "18c0336f-1d47-448b-a96d-ab176023b2e3",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "111d377c-07ed-4385-ab0c-a79da2149879",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "58d4840a-7468-467d-93fc-98129894010a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "27c4f614-da47-438e-8d27-9b629518d6cc",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "3e6d714f-5332-4cd4-8a01-cd9ce6d694d4",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "71826e20-d124-42b1-afd8-cac84dd21bfd",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bcfd3d1c-7b21-469a-ae61-6ee0e43fe134",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "bb935ab6-3a90-473b-b14a-a14ab6906718",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "07e77f37-1128-4094-85dc-c7b67a1c0aac",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "7688534c-ed25-4370-9461-9e96b9562d30",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5343deea-50e9-4ae4-a597-f094e3fb0aa2",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "838f0f2a-f5c1-44e0-bd0c-4868aec34a36",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "1773444d-7e78-4868-81ea-105b0d7b3969",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "2e66c92e-18f7-44dd-9a0f-8882677fcc7e",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "d4aaf88f-eb78-4f54-9488-dda6942b0a4f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5e970044-ae0f-4a53-9eb7-553c501235a0",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "8f5cff85-23aa-4074-a86a-1aaf12e1437c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "47d22406-3f99-44eb-9ff4-88df1b4bc004",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "6b6f4dd0-f960-4e4f-b598-bac92472226f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "bacee576-15e6-45b1-9871-d4ce08834cb2",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "c078b0f5-ec42-42ae-85da-0deac28e3d7d",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "77897549-b040-4283-9eb8-e22d2731fae9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "5f983b19-0431-404d-81d3-01797a556ef3",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "b128b713-f9e3-4387-8eb9-64c18fc5dc35",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "2c850269-9026-4e59-a045-e781cf476f3a",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "dcf700f7-6d84-4263-9846-62d68b538381",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "f51e6349-ee56-4f41-b678-3b93dcbce257",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "93dfcca0-a47e-49ce-a7d5-1b458a449125",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "27790139-1337-4338-8998-8da0c90f0501",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "64af772f-9ba0-4e49-a2f9-48380aecfe97",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c996669f-e677-4cec-8fe2-1165084bf1a9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "0a193724-d79e-40e6-a38b-abbf36b4bfb3",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "48102088-fefe-48da-be8a-ec52d1e4f16f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "49293b25-55a4-404d-82da-24464aac7a9d",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "a2c44d62-201c-496a-a283-14210be25850",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5a978f8a-5339-4813-b4c9-7c4ed3cc7a24",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "ff631865-4822-42e7-94b1-b03fe1f59125",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "8b7216fb-ad50-4700-8944-d867581d3f12",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8f0bdd6d-ed76-4b91-b3f5-22744288f880",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "438e3120-4e71-4071-8aea-a7033f0f0866",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "992bbb4f-e229-4739-b300-671b5017cc53",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "3d523acf-218c-47e3-b9b2-7e3d796813a5",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "64cea1b8-0f6f-4009-a100-6f07262744b4",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "29d9e2a7-342f-4ecb-b49a-d09a272a976e",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "1ba3e49d-0648-466d-b2be-c3c45416d1ce",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c010e8ab-ae93-40d1-b9b5-2884b0baab5c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "84d2799b-1446-44c2-94cd-9d05f2968265",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "eebc5b7f-b7c1-48a4-94bf-58938860bc9d",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "ce6123f5-4401-4fa0-a62c-161c041d773e",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "f1b91588-b388-43ea-9cc2-d20c86520ea7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "ba28fee9-9697-47c9-b9c6-1b5f0cebd4a7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "33a2663c-7fb4-4ce5-af61-91403408e0ae",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "97224df0-a444-4849-ae96-2860fff02a3b",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e136c460-3b70-493e-b027-47ca146e3da6",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "59a2e304-2803-48d4-ac23-5b0fff3783b7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a7ef7327-255a-4b76-a317-518a5bef2da7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "98e73994-730e-4008-a058-48a28b01eb21",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "ab708210-e6e8-4914-b65b-78895fcf91d4",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7920bd1a-69ff-4bc4-8d50-85291b38e4ae",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "4c150b6c-476b-43e4-b14d-5d4e35d601f6",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "f2a8921a-0f68-44e7-b74a-e1581c914f28",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "386655ce-d56c-4066-84d0-e4bf6b72b837",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "825fbaa1-8777-4e3a-b3e4-f2ced2ba3b1c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "33bbea6c-beaf-446d-8c12-a95aa1d2824d",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "c075c928-a519-4577-a737-d490be611e7a",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "69fbd7d5-b852-4cba-a218-1720b49b57a6",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "c5680219-8326-4225-b025-21d5b8fc4f7f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "cc6d3f46-11af-47c7-b16c-d21ba9ddc68a",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "4b5f1b98-4533-4032-903b-ab5e4d391b49",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "deeb23f9-ca72-4c50-a858-babaf948865b",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "412a2801-21a2-4e34-946e-d5fb740f6183",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e6bdcad8-2aed-44d8-919b-e35bc62a4c20",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "576d162e-855d-4eb3-b08a-9dabfe3a1383",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "bde94e6d-4415-4613-a7e5-29cec79056c7",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7647daca-28c6-499b-9dd8-af73fde062c9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "ae7fda8e-7a47-4c58-8505-19d367163d38",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "a95e4c71-37b1-411e-8785-da60fb638604",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1c5b76f2-ca5d-43c4-a9f0-62d9ff14d67f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6471d248-2247-476d-a176-8335689b27c9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "8da84568-ce7e-41f8-82b0-c6d4ffb12b6c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "d2baa321-eafd-4a3e-9d64-97e8fe5e6767",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "79b7b694-2765-4422-861e-c81e76880d06",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "da240c22-4321-4361-9b87-319d17876c02",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "6968c96d-7a9a-4129-85b3-387d77862487",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "e1e16e1d-741c-488d-b273-727713255fdc",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "b9ce8984-df82-4380-b0bc-223dab48440a",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "5d832640-2308-4afb-96a0-a31781fde9ff",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "5a616665-b6c6-4eee-bd36-56872b3bab6c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "51914962-c904-4f28-8520-23c7debeca1f",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "06cc532d-8853-40b3-b81a-968646252374",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "7b318fcd-0fc6-4d9b-ae85-52ae6a1eac4c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "e9ccbede-1539-42ff-86ee-ae4afc311211",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "e577b76e-2f2f-4e75-9d64-1bb882674835",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "baaac860-c258-4900-9d6d-7e0e073b022b",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "7c0c1004-8af9-4c1a-a9cd-a3d43d229862",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "5ae75678-b800-44ad-aa79-e1395cdc53e3",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "013edb79-47a1-4e41-9227-8d98de22ad8c",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "63e33b05-fd5c-444c-add9-1b9d5e6659a2",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "f87fdb9e-c115-4d43-89b7-0a1af0c192a9",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "47d041f4-01bd-4f06-b910-faa6369d7d27",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "a33112a7-52ce-48cd-812b-56e9fe7e4c70",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "db38938f-245d-4de4-b001-00a652259d55",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "71787250-1f7d-4b77-aef4-2519c2eca649",
+    "assessment_id": "88837941-cf0c-4ef7-87b5-bd3d4dcc795d",
+    "statement_id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "proficiency": 5,
+    "enjoyment": 2
+  },
+  {
+    "id": "6c8dc60b-c76b-4187-8385-383f886a1fb9",
+    "assessment_id": "abb483e3-0bc7-4edb-b7c9-dc29e22ea8f0",
+    "statement_id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "proficiency": 1,
+    "enjoyment": 3
+  },
+  {
+    "id": "1107b068-0984-479a-8dd3-873ed0636be1",
+    "assessment_id": "abb483e3-0bc7-4edb-b7c9-dc29e22ea8f0",
+    "statement_id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "proficiency": 2,
+    "enjoyment": 4
+  },
+  {
+    "id": "b35582e4-81ae-4eb2-93a0-17193fcc5a2a",
+    "assessment_id": "abb483e3-0bc7-4edb-b7c9-dc29e22ea8f0",
+    "statement_id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "proficiency": 3,
+    "enjoyment": 5
+  },
+  {
+    "id": "6bcaed04-0f77-419d-ab7d-74db5e3005fb",
+    "assessment_id": "abb483e3-0bc7-4edb-b7c9-dc29e22ea8f0",
+    "statement_id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "proficiency": 4,
+    "enjoyment": 1
+  },
+  {
+    "id": "fa3db7c9-a093-45a0-9ceb-d12df69257a9",
+    "assessment_id": "abb483e3-0bc7-4edb-b7c9-dc29e22ea8f0",
+    "statement_id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "proficiency": 5,
+    "enjoyment": 2
+  }
+]

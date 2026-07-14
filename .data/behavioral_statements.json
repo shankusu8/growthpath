@@ -1,0 +1,842 @@
+[
+  {
+    "id": "c104f979-d5db-4688-ad05-2b41ebc1d91e",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "别人觉得混乱的争论，我能理出谁在说什么、分歧点在哪",
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "id": "22cfc503-805b-455c-9c38-c02e3ddf216f",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "看一篇长文章，我能快速抓住核心论点和论证逻辑",
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "id": "1f61de11-f344-49d6-a294-16f486965b8c",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "别人觉得复杂的问题，我三言两语就能讲清楚",
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "id": "2ac0b30f-4bed-4278-aa22-5a5ea8fd76ee",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "写工作总结或周报，我不需要憋很久就能流畅写出来",
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "id": "c0f8e384-29a0-4ec7-a122-edd717459ff1",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "朋友让我帮忙改一段文字，我总能让它更流畅",
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "id": "c491aa7a-409e-4ddb-b4f6-85561ea98f05",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "我有时会随手记录脑海里的想法，不知不觉就写了很长",
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "id": "863c6238-5aa7-4d50-a7b6-c511d0ec027f",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "我习惯把事情拆解成小步骤，一步步完成",
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "id": "5f5e9c5a-6f15-47ed-b769-c925ff73bcf7",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "面对一个新领域，我喜欢先画一个整体框架再深入细节",
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "id": "672bdefb-9e0a-4c2c-9b1d-d355d202905a",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "做项目规划时，我会考虑各个部分之间的相互影响",
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "id": "c2d9b94d-ca7b-441e-9d6b-900b46646874",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "做决策时，我会列出利弊清单来辅助判断",
+    "sort_order": 10,
+    "is_active": true
+  },
+  {
+    "id": "51327c3f-c83e-4d2c-81d9-7dbdfd55d6d8",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "看到一条新闻或观点，我会下意识去想\"来源可靠吗？\"",
+    "sort_order": 11,
+    "is_active": true
+  },
+  {
+    "id": "42c5b23d-a8f1-4795-816d-5ebd0f276116",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "别人都说好的方案，我往往能看出潜在的风险点",
+    "sort_order": 12,
+    "is_active": true
+  },
+  {
+    "id": "da793e44-f430-4131-ade6-54fcafc8fcd2",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "我能把零散的信息整合成一个完整的框架",
+    "sort_order": 13,
+    "is_active": true
+  },
+  {
+    "id": "243acd5b-069c-42e8-b5f6-ebf37d8378d6",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "听完一场讲座，我能用几句话概括核心要点",
+    "sort_order": 14,
+    "is_active": true
+  },
+  {
+    "id": "4b806008-1ff8-4725-9cdc-91e102e33bf6",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "和不同背景的人交流时，我能找到大家观点的共同点",
+    "sort_order": 15,
+    "is_active": true
+  },
+  {
+    "id": "244e3a19-527c-46b1-914b-078591c5d059",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "学新东西时，我比大多数人上手更快",
+    "sort_order": 16,
+    "is_active": true
+  },
+  {
+    "id": "de84ef24-d0ee-48d2-bfa8-6bc0a67fc060",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "接触一个从未用过的软件，我不看教程也能摸索个七七八八",
+    "sort_order": 17,
+    "is_active": true
+  },
+  {
+    "id": "0d589a1e-fa7a-427f-8c8e-97bedafb12f7",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "需要临时准备一个不熟悉的主题分享，我能快速搞定",
+    "sort_order": 18,
+    "is_active": true
+  },
+  {
+    "id": "2437e298-5ad0-4878-bdce-05fca6689af2",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "我对数字和图表有天然的亲近感",
+    "sort_order": 19,
+    "is_active": true
+  },
+  {
+    "id": "9d80427c-ba8c-43e6-a0c4-d2b1ece7e787",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "心算或者估算，我通常比身边的人更快",
+    "sort_order": 20,
+    "is_active": true
+  },
+  {
+    "id": "4ac945b1-0736-4b8e-9295-4b07fb51b9fa",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "分析投资回报或性价比时，我习惯用数据说话",
+    "sort_order": 21,
+    "is_active": true
+  },
+  {
+    "id": "dce80ffe-c4b1-4a9d-a045-ed5cfb0f79f1",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "我经常能发现不同事情之间的规律和联系",
+    "sort_order": 22,
+    "is_active": true
+  },
+  {
+    "id": "b90b31c0-0fb8-421a-9c25-1091d8fa9c73",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "看了几个案例，我就能总结出一套可复用的方法",
+    "sort_order": 23,
+    "is_active": true
+  },
+  {
+    "id": "58d4840a-7468-467d-93fc-98129894010a",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "text": "在不同行业和领域之间，我总能找到相似的运作模式",
+    "sort_order": 24,
+    "is_active": true
+  },
+  {
+    "id": "72a8faa9-04dd-48ce-92a3-7986c409c9e7",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "学写代码或搭建网站，对我来说不算难题",
+    "sort_order": 25,
+    "is_active": true
+  },
+  {
+    "id": "6b421b4f-5962-4a00-b233-58bec364c69d",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "遇到重复性工作，我第一反应是\"能不能写个脚本自动化\"",
+    "sort_order": 26,
+    "is_active": true
+  },
+  {
+    "id": "3ab5f061-9361-4577-a9a6-2822913e31f8",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "和技术同学沟通需求时，我能理解他们说的技术限制",
+    "sort_order": 27,
+    "is_active": true
+  },
+  {
+    "id": "c30a7877-a58e-4a4a-8682-05385fc24bc4",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "用 Excel 或工具处理数据，我觉得挺有意思",
+    "sort_order": 28,
+    "is_active": true
+  },
+  {
+    "id": "d487b229-54c4-48ce-a9e0-daf448d383d0",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "做决策前，我喜欢先看看数据怎么说",
+    "sort_order": 29,
+    "is_active": true
+  },
+  {
+    "id": "f04c3a23-1c8c-4752-aada-a31b89f17d5e",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "能从一堆报表和数据里找出业务异常点",
+    "sort_order": 30,
+    "is_active": true
+  },
+  {
+    "id": "351835b1-8451-46d6-a3a7-4efffb4668b4",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "看到一个 App，我总会想\"哪里可以做得更好\"",
+    "sort_order": 31,
+    "is_active": true
+  },
+  {
+    "id": "4adbcc55-27eb-425c-b5f2-a32bdac3ef11",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "朋友描述一个需求，我能快速在脑子里勾画出一个产品方案",
+    "sort_order": 32,
+    "is_active": true
+  },
+  {
+    "id": "d3fbf036-529e-4367-a136-ca9c471430b9",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "使用一个新工具，我会留意它的交互设计好在哪、差在哪",
+    "sort_order": 33,
+    "is_active": true
+  },
+  {
+    "id": "6c1f1721-ef67-4df5-80a0-48198298c84e",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "同时推进多个任务，我能保持有序不乱",
+    "sort_order": 34,
+    "is_active": true
+  },
+  {
+    "id": "7bd1f801-9f86-4c3e-b738-f7de79247e47",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "团队里有人进度落后，我通常能及时发现并协调",
+    "sort_order": 35,
+    "is_active": true
+  },
+  {
+    "id": "8aea9381-2d51-4f91-88e8-99b466f3afb0",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "把一个混乱的项目理出清晰的时间线，很有成就感",
+    "sort_order": 36,
+    "is_active": true
+  },
+  {
+    "id": "982e5454-fa6d-4fee-8c06-ab40b966a706",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "我喜欢研究一个系统是怎么运作的",
+    "sort_order": 37,
+    "is_active": true
+  },
+  {
+    "id": "7155e0bd-2124-4f10-8547-da248cc5d62f",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "接手一个已有业务，我会先摸清它的运转逻辑再动手改",
+    "sort_order": 38,
+    "is_active": true
+  },
+  {
+    "id": "74ff14b6-4ef8-458a-8f95-578b88647c4b",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "关注长期效率提升，而不是每次都临时救火",
+    "sort_order": 39,
+    "is_active": true
+  },
+  {
+    "id": "3cf5b7ce-c906-435d-b63d-57fbc8991144",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "排版和配色让我感到享受，而不是烦躁",
+    "sort_order": 40,
+    "is_active": true
+  },
+  {
+    "id": "6e8aaa3d-b36e-481e-8fee-63dd5aa98a85",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "做一个表单或页面，我会反复琢磨怎么让用户少点一步",
+    "sort_order": 41,
+    "is_active": true
+  },
+  {
+    "id": "e654b9ea-79e3-4e45-ac83-e3b6ad19551d",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "看到一个设计糟糕的界面，我有冲动想重新排布一下",
+    "sort_order": 42,
+    "is_active": true
+  },
+  {
+    "id": "2d30d07c-b00e-4f9e-af7c-2a188624aa29",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "我喜欢捣鼓各种软件工具，找到提高效率的方法",
+    "sort_order": 43,
+    "is_active": true
+  },
+  {
+    "id": "b108b678-c168-47ff-af67-cbbb87067bea",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "手机和电脑上总有一些小众效率工具，朋友会问我要推荐",
+    "sort_order": 44,
+    "is_active": true
+  },
+  {
+    "id": "6f6dae97-ab5f-4245-9c15-1e8a28935b5e",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "重复做了三次同一件事，我就会想找个自动化方案",
+    "sort_order": 45,
+    "is_active": true
+  },
+  {
+    "id": "d913408e-5593-4a27-90f9-fcfb04ba4500",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "写说明文档或教程，别人说很容易看懂",
+    "sort_order": 46,
+    "is_active": true
+  },
+  {
+    "id": "73ad7963-39e3-4009-b875-9be8afbe28f3",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "把一个复杂的技术概念解释给外行听，我乐在其中",
+    "sort_order": 47,
+    "is_active": true
+  },
+  {
+    "id": "20e76b93-bd58-4203-a875-1c9430e8b856",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "text": "整理知识库或 wiki，我会主动维护让它保持更新",
+    "sort_order": 48,
+    "is_active": true
+  },
+  {
+    "id": "27790139-1337-4338-8998-8da0c90f0501",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "在会议上，我经常能推动大家达成共识",
+    "sort_order": 49,
+    "is_active": true
+  },
+  {
+    "id": "59670eec-fca2-4225-8518-2e539fe1b63a",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "和别人有不同意见时，我能表达清楚但不会让对方难堪",
+    "sort_order": 50,
+    "is_active": true
+  },
+  {
+    "id": "2f0fd7e6-bced-4234-9170-2a5bd90bbf0d",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "即使对方情绪激动，我也能保持冷静，把对话拉回正轨",
+    "sort_order": 51,
+    "is_active": true
+  },
+  {
+    "id": "5a07c0ba-f96c-441f-b2d4-22be1038f4c9",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "团队里的人遇到问题，经常来找我商量",
+    "sort_order": 52,
+    "is_active": true
+  },
+  {
+    "id": "562fdedb-6ab2-449e-9404-13714fe50cfd",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "我能感知到团队里微妙的气氛变化",
+    "sort_order": 53,
+    "is_active": true
+  },
+  {
+    "id": "9060ded4-2797-4a87-b017-bd375cabb4c9",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "小组分工时，我清楚谁适合做什么，能合理分配任务",
+    "sort_order": 54,
+    "is_active": true
+  },
+  {
+    "id": "d1dd7b00-85c3-43cf-bbb8-6fda6459aaf1",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "带一个团队做事，我更关注每个人的成长而不仅仅是结果",
+    "sort_order": 55,
+    "is_active": true
+  },
+  {
+    "id": "7d6e9826-546a-479d-add5-55ab53b26462",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "下属犯了错，我会先了解原因再决定怎么处理",
+    "sort_order": 56,
+    "is_active": true
+  },
+  {
+    "id": "ea1ad6ab-0590-4ff9-a6fa-5fbb6bd9b4d7",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "大家意见不统一时，我能做出决断并让大家接受",
+    "sort_order": 57,
+    "is_active": true
+  },
+  {
+    "id": "17804b69-77ef-4c1a-a01b-e296711b5970",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "教别人学会一个东西，让我很有满足感",
+    "sort_order": 58,
+    "is_active": true
+  },
+  {
+    "id": "80e19ebc-7160-4910-8e53-e323e595c8e3",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "向非专业人士解释技术问题，我可以用他们听得懂的方式",
+    "sort_order": 59,
+    "is_active": true
+  },
+  {
+    "id": "92826f9c-8515-4ac7-adfa-a5994b07b4b4",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "带新人的时候，我知道什么时候该放手让他自己试",
+    "sort_order": 60,
+    "is_active": true
+  },
+  {
+    "id": "8cddf8fa-c5f3-40b9-91f3-531877d6247e",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "说服别人接受我的观点，通常不太费劲",
+    "sort_order": 61,
+    "is_active": true
+  },
+  {
+    "id": "b8cd2145-220b-461a-ba33-594f5c19a2c4",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "讨价还价或者谈条件，我不会轻易让步",
+    "sort_order": 62,
+    "is_active": true
+  },
+  {
+    "id": "a49ab076-1486-451d-b2fb-37051ac654de",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "推销一个想法时，我会先站在对方角度想他会关心什么",
+    "sort_order": 63,
+    "is_active": true
+  },
+  {
+    "id": "d35a9060-09a8-4c98-9e23-7f3b3dd15c8a",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "和陌生人聊天，我一般不会觉得尴尬",
+    "sort_order": 64,
+    "is_active": true
+  },
+  {
+    "id": "9ebef2a0-9e2f-47c5-9e1a-3b1253016da8",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "客户带着怒气来，我一般能让对方平静下来",
+    "sort_order": 65,
+    "is_active": true
+  },
+  {
+    "id": "08bd1534-67b1-4074-8dcc-c30cc9d004cb",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "即使不是我的错，我也愿意先帮对方把问题解决了",
+    "sort_order": 66,
+    "is_active": true
+  },
+  {
+    "id": "2d0d6833-504a-4ed9-88b7-073b8e9ed60b",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "我能在不同部门之间协调资源，推动事情落地",
+    "sort_order": 67,
+    "is_active": true
+  },
+  {
+    "id": "8e5057c5-7635-4d2d-a978-2d84ab2d9baa",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "两个团队各说各话时，我能找到双方利益的交集",
+    "sort_order": 68,
+    "is_active": true
+  },
+  {
+    "id": "a2de66d6-6e8a-4bd3-8563-919cc9ad09a1",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "推动一个需要多方配合的事情时，我知道该找谁、怎么说",
+    "sort_order": 69,
+    "is_active": true
+  },
+  {
+    "id": "6a998685-7bed-4ea0-aa7d-e79de05ed429",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "站在台上面对一群人讲话，我基本不会紧张",
+    "sort_order": 70,
+    "is_active": true
+  },
+  {
+    "id": "cb564b64-0e33-4375-9764-72e28acd22b9",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "让我即兴做一个 3 分钟的发言，不会让我慌张",
+    "sort_order": 71,
+    "is_active": true
+  },
+  {
+    "id": "219a6ab2-6323-4c91-b01f-6e2af1b7b65c",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "text": "做 PPT 汇报时，我会考虑听众想听什么，而不是我想讲什么",
+    "sort_order": 72,
+    "is_active": true
+  },
+  {
+    "id": "ffa85fcd-5b06-438a-a503-f72475523e67",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "看到好看的画面或设计，我会琢磨它怎么做到的",
+    "sort_order": 73,
+    "is_active": true
+  },
+  {
+    "id": "2698adf2-7d16-41c1-b6ff-94136a066104",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "做一份海报或宣传图，我对字体和颜色有自己的审美",
+    "sort_order": 74,
+    "is_active": true
+  },
+  {
+    "id": "0397acd4-2e7d-4af6-b6c3-6a2dfff2f7fd",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "朋友做东西需要配色建议，经常会来问我",
+    "sort_order": 75,
+    "is_active": true
+  },
+  {
+    "id": "45e678cc-4298-46ee-8441-68ed612ff231",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "我脑子里经常冒出各种新点子",
+    "sort_order": 76,
+    "is_active": true
+  },
+  {
+    "id": "7b1ccc2d-02d3-4e54-9474-132a019dc8a4",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "经营自己的公众号、短视频或博客，我很享受",
+    "sort_order": 77,
+    "is_active": true
+  },
+  {
+    "id": "6bf52fa5-9fbb-4609-b099-0bb6bb74840d",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "看到热点事件，我能想到独特的角度来解读",
+    "sort_order": 78,
+    "is_active": true
+  },
+  {
+    "id": "fe4195b8-cea9-4960-96f1-7be15ead0dea",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "用图片或视频来表达想法，比写文字更让我顺手",
+    "sort_order": 79,
+    "is_active": true
+  },
+  {
+    "id": "934e1e45-f0a9-43cc-9c9e-3fb42c4418df",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "剪一个视频，我会在意节奏、转场和配乐",
+    "sort_order": 80,
+    "is_active": true
+  },
+  {
+    "id": "7291eaa7-bd79-495b-9fef-7c58e58c93b7",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "看到一条好视频，我会拆解它的剪辑手法",
+    "sort_order": 81,
+    "is_active": true
+  },
+  {
+    "id": "8b011233-bace-4be8-bf7b-207974b73b97",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "听一首歌，我会注意到编曲里的细节",
+    "sort_order": 82,
+    "is_active": true
+  },
+  {
+    "id": "07338a87-b8a1-466e-a29e-940a48b774e1",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "我的歌单分类很细致，不同心情听不同的音乐",
+    "sort_order": 83,
+    "is_active": true
+  },
+  {
+    "id": "c075c928-a519-4577-a737-d490be611e7a",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "朋友让我推荐音乐，我能根据他的口味给出建议",
+    "sort_order": 84,
+    "is_active": true
+  },
+  {
+    "id": "80250a94-8169-41eb-ac72-c3f7a58f3fd4",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "拍出的照片，朋友经常说很好看",
+    "sort_order": 85,
+    "is_active": true
+  },
+  {
+    "id": "b6697dfb-c050-45f0-a3cb-9a3702c4109f",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "旅行时我习惯用镜头捕捉瞬间，而不只是打卡",
+    "sort_order": 86,
+    "is_active": true
+  },
+  {
+    "id": "e35e805a-74ae-44f9-a13c-5a39e6e75897",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "看到一个场景，我脑子里会自动想\"这个角度拍最好\"",
+    "sort_order": 87,
+    "is_active": true
+  },
+  {
+    "id": "b5d52a3d-be7f-4d37-a6d5-3a77b887b9dd",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "我能讲一个故事，让人听得很入迷",
+    "sort_order": 88,
+    "is_active": true
+  },
+  {
+    "id": "ea2cdfca-0b95-4ae6-998c-e64ae24226e8",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "写朋友圈或微博，我经常能让很多人互动",
+    "sort_order": 89,
+    "is_active": true
+  },
+  {
+    "id": "d33648a5-5f0a-4501-9994-0b29b07fdd55",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "描述一件普通的事情，我能找到有趣的切入点",
+    "sort_order": 90,
+    "is_active": true
+  },
+  {
+    "id": "212258e9-9a2b-4cdf-a049-0e3b244ae8c1",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "策划一次活动或聚会，我从头到尾都能搞定",
+    "sort_order": 91,
+    "is_active": true
+  },
+  {
+    "id": "1feae80d-dde9-42d3-a157-ffb2887196d4",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "朋友聚会，我往往是那个张罗和组织的人",
+    "sort_order": 92,
+    "is_active": true
+  },
+  {
+    "id": "01cc6482-2623-42f1-b9fb-67745f38af9a",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "做活动方案时，我会考虑到每一个环节的体验",
+    "sort_order": 93,
+    "is_active": true
+  },
+  {
+    "id": "5af89101-db5b-4be4-87d5-279d8c19f873",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "我能为一个品牌想出一个让人记住的口号",
+    "sort_order": 94,
+    "is_active": true
+  },
+  {
+    "id": "3beb16e1-2e05-45a0-855a-89df61bb2569",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "做 PPT 时，我更习惯用图和故事而不是大段文字",
+    "sort_order": 95,
+    "is_active": true
+  },
+  {
+    "id": "5a15a295-0713-41ba-b700-fd14ed960714",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "text": "我关注品牌背后传递的价值观，而不只是产品功能",
+    "sort_order": 96,
+    "is_active": true
+  },
+  {
+    "id": "5132ba88-e3ce-4fd1-8fea-64e51d8ef73c",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "我很少拖延，到了时间就会开始做事",
+    "sort_order": 97,
+    "is_active": true
+  },
+  {
+    "id": "1095dd07-608f-4880-962e-c9217c9858c7",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "每天开始工作前，我心里有一个大概的优先级清单",
+    "sort_order": 98,
+    "is_active": true
+  },
+  {
+    "id": "1a0230a9-7337-4128-a91e-8e20def7e9ef",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "别人问我\"你有空吗\"，我能准确判断自己有没有时间",
+    "sort_order": 99,
+    "is_active": true
+  },
+  {
+    "id": "433fa850-f8c7-4e9b-9aed-fe19aa7a91be",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "别人觉得繁琐的细节工作，我能耐心做到位",
+    "sort_order": 100,
+    "is_active": true
+  },
+  {
+    "id": "faa73bea-bdcc-4635-bff8-b1bbacc04dbb",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "提交一份文档前，我会反复检查格式和错别字",
+    "sort_order": 101,
+    "is_active": true
+  },
+  {
+    "id": "cfb0b99b-7de5-48ac-a0fe-c7b304c4c7f0",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "做一个东西，我对\"差不多\"和\"到位了\"的区别很敏感",
+    "sort_order": 102,
+    "is_active": true
+  },
+  {
+    "id": "9b768e33-c53e-4f22-a461-aaffe4059116",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "发生突发事件时，我是能稳住局面的那个人",
+    "sort_order": 103,
+    "is_active": true
+  },
+  {
+    "id": "5ba67ab7-d329-46ae-a27e-4773e4b9faf1",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "项目突然出了大问题，我第一反应是\"怎么补救\"而不是\"谁的锅\"",
+    "sort_order": 104,
+    "is_active": true
+  },
+  {
+    "id": "31fd11ea-bb9b-478e-b3c4-e5dcdfcd4cc0",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "面对压力和紧迫的截止日期，我反而更专注",
+    "sort_order": 105,
+    "is_active": true
+  },
+  {
+    "id": "2e905546-e70d-4edf-a512-6b2ac8d9d4ab",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "手里同时有好几件事，我能分得清轻重缓急",
+    "sort_order": 106,
+    "is_active": true
+  },
+  {
+    "id": "733511b6-9b91-40eb-88d7-048026bf03b2",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "有人临时打断我的工作，我能快速切换再回到原来的状态",
+    "sort_order": 107,
+    "is_active": true
+  },
+  {
+    "id": "06cc532d-8853-40b3-b81a-968646252374",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "面对一堆待办事项，我不会焦虑，而是逐个解决",
+    "sort_order": 108,
+    "is_active": true
+  },
+  {
+    "id": "6885b0e4-95bb-47a6-b563-aa7145c62ad6",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "我的文件、笔记和资料总是井井有条",
+    "sort_order": 109,
+    "is_active": true
+  },
+  {
+    "id": "0bea5e74-5845-4e74-9148-a606c252c60f",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "找一个半年前的文件，我能在 30 秒内定位到",
+    "sort_order": 110,
+    "is_active": true
+  },
+  {
+    "id": "26997256-7c2f-4b8a-9486-f07a55df9e15",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "接手别人留下的混乱资料，我愿意花时间重新整理",
+    "sort_order": 111,
+    "is_active": true
+  },
+  {
+    "id": "61c8bc08-e94f-43b7-bec8-c0c0c42900d3",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "卖东西或推销产品，对我来说不是难事",
+    "sort_order": 112,
+    "is_active": true
+  },
+  {
+    "id": "37bf2dc0-5d3b-4368-9091-59061c688e61",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "向别人推荐一部电影或一家餐厅，对方通常会去",
+    "sort_order": 113,
+    "is_active": true
+  },
+  {
+    "id": "0c788d47-03a5-41b5-98d7-887fdaeac34c",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "我能敏锐地发现对方的需求，然后自然地介绍合适的方案",
+    "sort_order": 114,
+    "is_active": true
+  },
+  {
+    "id": "f11a01d7-e0bc-4ea4-9fce-e516c79b5fe7",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "我对自己的收入和支出很清楚，会做规划",
+    "sort_order": 115,
+    "is_active": true
+  },
+  {
+    "id": "8cd15b6c-9c8a-4452-887d-d5f5817c0df8",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "做预算时，我会给意外情况留出缓冲",
+    "sort_order": 116,
+    "is_active": true
+  },
+  {
+    "id": "d0d0ac57-d3b3-4ed7-9312-ad66d601be99",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "朋友向我请教理财问题，我能给出务实建议",
+    "sort_order": 117,
+    "is_active": true
+  },
+  {
+    "id": "fc57a58f-b8b0-4c81-8de9-7d4dac450302",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "喜欢做事前把从头到尾想清楚再开始",
+    "sort_order": 118,
+    "is_active": true
+  },
+  {
+    "id": "db38938f-245d-4de4-b001-00a652259d55",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "做年度计划时，我会考虑未来两三年的方向",
+    "sort_order": 119,
+    "is_active": true
+  },
+  {
+    "id": "40e6608a-8b98-4740-a70b-9c5f5f253029",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "text": "不只关注眼前的任务，我习惯想\"这件事半年后回头看会怎样\"",
+    "sort_order": 120,
+    "is_active": true
+  }
+]

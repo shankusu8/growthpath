@@ -1,0 +1,110 @@
+[
+  {
+    "id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "name": "软件工程师",
+    "category": "技术",
+    "description": "设计和开发软件系统，涵盖前端、后端、全栈等方向",
+    "avg_salary": "15-50K/月",
+    "growth_potential": 9,
+    "is_active": true
+  },
+  {
+    "id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "name": "产品经理",
+    "category": "管理",
+    "description": "负责产品战略、需求分析和跨团队协调",
+    "avg_salary": "15-45K/月",
+    "growth_potential": 8,
+    "is_active": true
+  },
+  {
+    "id": "81635f94-5c1c-4895-9f93-46adde2abf3c",
+    "name": "UI/UX设计师",
+    "category": "设计",
+    "description": "设计用户界面和交互体验，确保产品美观易用",
+    "avg_salary": "12-35K/月",
+    "growth_potential": 7,
+    "is_active": true
+  },
+  {
+    "id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "name": "数据分析师",
+    "category": "技术",
+    "description": "从数据中提取洞察，支持业务决策",
+    "avg_salary": "12-35K/月",
+    "growth_potential": 8,
+    "is_active": true
+  },
+  {
+    "id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "name": "项目经理",
+    "category": "管理",
+    "description": "规划、执行和交付项目，管理资源和时间线",
+    "avg_salary": "12-35K/月",
+    "growth_potential": 7,
+    "is_active": true
+  },
+  {
+    "id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "name": "内容创作者",
+    "category": "创意",
+    "description": "策划和制作文字、视频、图像等内容",
+    "avg_salary": "8-40K/月",
+    "growth_potential": 8,
+    "is_active": true
+  },
+  {
+    "id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "name": "销售经理",
+    "category": "商务",
+    "description": "管理销售团队，制定销售策略，达成业绩目标",
+    "avg_salary": "15-40K/月",
+    "growth_potential": 6,
+    "is_active": true
+  },
+  {
+    "id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "name": "教师/培训师",
+    "category": "教育",
+    "description": "设计和交付教学内容，培养学生的知识和技能",
+    "avg_salary": "10-25K/月",
+    "growth_potential": 6,
+    "is_active": true
+  },
+  {
+    "id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "name": "运营总监",
+    "category": "管理",
+    "description": "统筹公司或部门的日常运营，优化流程和效率",
+    "avg_salary": "20-50K/月",
+    "growth_potential": 7,
+    "is_active": true
+  },
+  {
+    "id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "name": "品牌营销经理",
+    "category": "市场",
+    "description": "制定品牌战略，管理和执行营销活动",
+    "avg_salary": "15-40K/月",
+    "growth_potential": 7,
+    "is_active": true
+  },
+  {
+    "id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "name": "自由职业者",
+    "category": "综合",
+    "description": "以独立身份提供专业技能服务，灵活安排工作",
+    "avg_salary": "变动较大",
+    "growth_potential": 7,
+    "is_active": true
+  },
+  {
+    "id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "name": "创业者",
+    "category": "管理",
+    "description": "发现机会，组建团队，从零到一打造产品或服务",
+    "avg_salary": "不确定",
+    "growth_potential": 10,
+    "is_active": true
+  }
+]

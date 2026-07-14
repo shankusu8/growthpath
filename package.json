@@ -1,0 +1,30 @@
+{
+  "name": "growthpath",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "dev:server": "pnpm --filter @growthpath/server dev",
+    "dev:client": "pnpm --filter @growthpath/client dev",
+    "build": "pnpm -r build",
+    "build:shared": "pnpm --filter @growthpath/shared build",
+    "build:server": "pnpm --filter @growthpath/server build",
+    "build:client": "pnpm --filter @growthpath/client build",
+    "lint": "eslint 'packages/*/src/**/*.{ts,tsx,vue}'",
+    "format": "prettier --write 'packages/*/src/**/*.{ts,tsx,vue,scss}'",
+    "db:migrate": "pnpm --filter @growthpath/server db:migrate",
+    "db:seed": "pnpm --filter @growthpath/server db:seed",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.16.0",
+    "@typescript-eslint/parser": "^8.16.0",
+    "eslint": "^9.16.0",
+    "eslint-plugin-vue": "^9.32.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人成长网站 — 产品需求文档 (PRD)</title>
+<style>
+  :root {
+    --purple-50: #EEEDFE; --purple-200: #AFA9EC; --purple-600: #534AB7; --purple-800: #3C3489;
+    --teal-50: #E1F5EE; --teal-600: #0F6E56; --teal-800: #085041;
+    --blue-50: #E6F1FB; --blue-600: #185FA5; --blue-800: #0C447C;
+    --amber-50: #FAEEDA; --amber-600: #854F0B; --amber-200: #FAC775;
+    --green-50: #EAF3DE; --green-600: #3B6D11; --green-800: #27500A;
+    --red-50: #FCEBEB; --red-600: #A32D2D;
+    --gray-50: #F1EFE8; --gray-100: #D3D1C7; --gray-600: #5F5E5A; --gray-800: #444441;
+    --text: #2C2C2A; --text-s: #5F5E5A;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+    font-size: 14px; line-height: 1.7; color: var(--text);
+    background: #fafaf8; padding: 0 0 60px;
+  }
+
+  /* Header */
+  .doc-header {
+    background: var(--purple-600); color: #fff;
+    padding: 40px 48px 32px;
+  }
+  .doc-header .tag { font-size: 11px; letter-spacing: .08em; opacity: .7; margin-bottom: 8px; }
+  .doc-header h1 { font-size: 26px; font-weight: 600; margin-bottom: 8px; }
+  .doc-header .subtitle { font-size: 14px; opacity: .8; }
+  .meta-row { display: flex; gap: 24px; margin-top: 20px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; opacity: .75; }
+  .meta-item span { opacity: 1; font-weight: 500; }
+
+  /* Layout */
+  .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  /* TOC */
+  .toc-card {
+    background: var(--purple-50); border: 0.5px solid var(--purple-200);
+    border-radius: var(--radius); padding: 20px 24px; margin: 32px 0 0;
+  }
+  .toc-card h3 { font-size: 13px; font-weight: 500; color: var(--purple-800); margin-bottom: 12px; }
+  .toc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px; }
+  .toc-item { font-size: 13px; color: var(--purple-600); text-decoration: none; padding: 4px 0; }
+  .toc-item:hover { text-decoration: underline; }
+
+  /* Sections */
+  .section { margin-top: 40px; }
+  .section-title {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 18px; font-weight: 600; color: var(--text);
+    padding-bottom: 10px; border-bottom: 2px solid var(--gray-100);
+    margin-bottom: 20px;
+  }
+  .section-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--purple-600); color: #fff; font-size: 13px; font-weight: 600;
+    flex-shrink: 0;
+  }
+  .sub-title { font-size: 15px; font-weight: 500; margin: 24px 0 10px; color: var(--text); }
+
+  /* Cards & boxes */
+  .card {
+    background: #fff; border: 0.5px solid var(--gray-100);
+    border-radius: var(--radius); padding: 18px 20px; margin-bottom: 12px;
+  }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .info-box {
+    border-radius: var(--radius); padding: 14px 18px; margin-bottom: 10px;
+  }
+  .info-box.purple { background: var(--purple-50); border-left: 3px solid var(--purple-600); }
+  .info-box.teal   { background: var(--teal-50);   border-left: 3px solid var(--teal-600); }
+  .info-box.blue   { background: var(--blue-50);   border-left: 3px solid var(--blue-600); }
+  .info-box.amber  { background: var(--amber-50);  border-left: 3px solid var(--amber-600); }
+  .info-box.green  { background: var(--green-50);  border-left: 3px solid var(--green-600); }
+  .info-box.red    { background: var(--red-50);    border-left: 3px solid var(--red-600); }
+  .info-box h4 { font-size: 13px; font-weight: 500; margin-bottom: 6px; }
+  .info-box p, .info-box li { font-size: 13px; color: var(--text-s); }
+  .info-box ul { padding-left: 16px; }
+  .info-box li { margin-bottom: 3px; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 12px; }
+  th { background: var(--gray-50); font-weight: 500; padding: 9px 12px; text-align: left; border: 0.5px solid var(--gray-100); }
+  td { padding: 8px 12px; border: 0.5px solid var(--gray-100); vertical-align: top; }
+  tr:hover td { background: #fafaf8; }
+
+  /* Matrix */
+  .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+  .matrix-cell { border-radius: 8px; padding: 14px 16px; }
+  .matrix-cell h4 { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+  .matrix-cell p { font-size: 12px; }
+  .m-green { background: var(--green-50); border: 0.5px solid var(--green-600); }
+  .m-blue  { background: var(--blue-50);  border: 0.5px solid var(--blue-600); }
+  .m-amber { background: var(--amber-50); border: 0.5px solid var(--amber-600); }
+  .m-red   { background: var(--red-50);   border: 0.5px solid var(--red-600); }
+  .m-green h4 { color: var(--green-600); }
+  .m-blue h4  { color: var(--blue-600); }
+  .m-amber h4 { color: var(--amber-600); }
+  .m-red h4   { color: var(--red-600); }
+
+  /* Priority badges */
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 500;
+  }
+  .badge-p0 { background: var(--red-50); color: var(--red-600); }
+  .badge-p1 { background: var(--amber-50); color: var(--amber-600); }
+  .badge-p2 { background: var(--green-50); color: var(--green-600); }
+  .badge-core { background: var(--purple-50); color: var(--purple-600); }
+
+  /* User journey */
+  .journey { display: flex; align-items: center; gap: 0; overflow-x: auto; padding: 16px 0; }
+  .journey-step { flex-shrink: 0; text-align: center; }
+  .journey-circle {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--purple-50); border: 1.5px solid var(--purple-600);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 500; color: var(--purple-600);
+    margin: 0 auto 6px;
+  }
+  .journey-label { font-size: 11px; color: var(--text-s); width: 60px; }
+  .journey-arrow { font-size: 18px; color: var(--gray-100); padding: 0 4px; flex-shrink: 0; margin-bottom: 22px; }
+
+  /* Feature list */
+  .feat-list { list-style: none; padding: 0; }
+  .feat-list li {
+    padding: 8px 0 8px 20px; position: relative;
+    border-bottom: 0.5px solid var(--gray-100); font-size: 13px;
+  }
+  .feat-list li::before {
+    content: ''; position: absolute; left: 0; top: 14px;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--purple-600);
+  }
+  .feat-list li:last-child { border-bottom: none; }
+  .feat-sub { color: var(--text-s); font-size: 12px; margin-top: 2px; }
+
+  /* Phase timeline */
+  .phase-row { display: grid; grid-template-columns: 120px 1fr; gap: 16px; margin-bottom: 16px; align-items: start; }
+  .phase-label {
+    background: var(--purple-50); border: 0.5px solid var(--purple-200);
+    border-radius: 6px; padding: 6px 10px; font-size: 12px; font-weight: 500;
+    color: var(--purple-600); text-align: center;
+  }
+  .phase-content { padding-top: 2px; }
+  .phase-content p { font-size: 13px; }
+
+  p { margin-bottom: 8px; font-size: 14px; }
+  ul { padding-left: 20px; margin-bottom: 8px; }
+  li { font-size: 14px; margin-bottom: 4px; }
+
+  .highlight { background: var(--amber-50); padding: 2px 6px; border-radius: 3px; font-weight: 500; }
+
+  footer { text-align: center; font-size: 12px; color: var(--text-s); margin-top: 48px; padding-top: 24px; border-top: 0.5px solid var(--gray-100); }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="tag">PRD · 产品需求文档</div>
+  <h1>个人成长网站</h1>
+  <div class="subtitle">以「技能 &amp; 事业自我发现」为核心，覆盖身心健康、心智认知、技能职业、社交关系四大成长维度</div>
+  <div class="meta-row">
+    <div class="meta-item">文档版本 <span>v1.0</span></div>
+    <div class="meta-item">日期 <span>2026-07-01</span></div>
+    <div class="meta-item">状态 <span>初稿</span></div>
+    <div class="meta-item">文档类型 <span>产品需求文档</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- TOC -->
+  <div class="toc-card">
+    <h3>目录</h3>
+    <div class="toc-grid">
+      <a class="toc-item" href="#s1">1. 产品概述</a>
+      <a class="toc-item" href="#s2">2. 目标用户</a>
+      <a class="toc-item" href="#s3">3. 核心理念</a>
+      <a class="toc-item" href="#s4">4. 技能事业探索（核心）</a>
+      <a class="toc-item" href="#s5">5. 身心健康模块</a>
+      <a class="toc-item" href="#s6">6. 心智与认知模块</a>
+      <a class="toc-item" href="#s7">7. 技能与职业模块</a>
+      <a class="toc-item" href="#s8">8. 社交关系模块</a>
+      <a class="toc-item" href="#s9">9. 用户旅程</a>
+      <a class="toc-item" href="#s10">10. 功能优先级</a>
+      <a class="toc-item" href="#s11">11. 技术架构建议</a>
+      <a class="toc-item" href="#s12">12. 分期规划</a>
+      <a class="toc-item" href="#s13">13. 成功指标</a>
+    </div>
+  </div>
+
+  <!-- 1. 产品概述 -->
+  <div class="section" id="s1">
+    <div class="section-title"><span class="section-num">1</span> 产品概述</div>
+
+    <div class="info-box purple">
+      <h4>产品愿景</h4>
+      <p>帮助每个人找到「擅长且热爱的事」，在此基础上构建可持续的事业与有意义的人生，同时兼顾身心、认知、社交的全面成长。</p>
+    </div>
+
+    <p>个人成长是一个多维度、长周期的系统工程。许多人在职业发展中面临两个核心困境：一是不清楚自己真正擅长什么，二是不知道自己真正喜欢什么。当这两个问题没有答案，所有努力都可能方向偏差。</p>
+
+    <p>本产品以<span class="highlight">技能与事业的自我发现</span>为最核心功能，围绕「擅长-喜欢」四象限矩阵构建用户的成长路径。同时，将身心健康、心智认知、社交关系作为支撑系统，形成完整的个人成长闭环。</p>
+
+    <div class="sub-title">核心定位</div>
+    <div class="card-grid">
+      <div class="info-box teal">
+        <h4>不是什么</h4>
+        <ul>
+          <li>不是单纯的习惯打卡 App</li>
+          <li>不是课程平台</li>
+          <li>不是职业招聘网站</li>
+          <li>不是心理咨询工具</li>
+        </ul>
+      </div>
+      <div class="info-box purple">
+        <h4>是什么</h4>
+        <ul>
+          <li>个人成长的「导航仪」</li>
+          <li>技能与事业的「自我发现平台」</li>
+          <li>多维度成长的「追踪与反思系统」</li>
+          <li>志同道合者的「连接社群」</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 目标用户 -->
+  <div class="section" id="s2">
+    <div class="section-title"><span class="section-num">2</span> 目标用户</div>
+
+    <table>
+      <tr>
+        <th>用户类型</th>
+        <th>核心诉求</th>
+        <th>典型场景</th>
+        <th>优先级</th>
+      </tr>
+      <tr>
+        <td><strong>迷茫期职场人</strong><br><small>25–35岁，工作3–8年</small></td>
+        <td>重新审视自己，寻找更适合的方向</td>
+        <td>觉得现在的工作不对劲，想转型但不知道往哪走</td>
+        <td><span class="badge badge-p0">P0</span></td>
+      </tr>
+      <tr>
+        <td><strong>应届/在校学生</strong><br><small>18–25岁</small></td>
+        <td>提前探索自我，规划职业方向</td>
+        <td>大学生不知道毕业后做什么，想提前摸清自己的优势</td>
+        <td><span class="badge badge-p0">P0</span></td>
+      </tr>
+      <tr>
+        <td><strong>主动成长者</strong><br><small>全年龄段</small></td>
+        <td>系统性追踪与提升全方位成长</td>
+        <td>已有方向，想用工具记录、复盘、持续精进</td>
+        <td><span class="badge badge-p1">P1</span></td>
+      </tr>
+      <tr>
+        <td><strong>人生转折者</strong><br><small>35–50岁</small></td>
+        <td>重新评估人生优先级，做出新选择</td>
+        <td>中年危机，想从头规划第二人生</td>
+        <td><span class="badge badge-p1">P1</span></td>
+      </tr>
+    </table>
+
+    <div class="info-box blue">
+      <h4>核心用户画像（主要目标）</h4>
+      <ul>
+        <li>年龄 22–35 岁，有一定自我反思意识</li>
+        <li>对「成为更好的自己」有真实需求，愿意为此投入时间</li>
+        <li>感受过「努力了但方向不对」的挫败感</li>
+        <li>对职业方向有困惑，或对当前状态不满意但找不到出路</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 3. 核心理念 -->
+  <div class="section" id="s3">
+    <div class="section-title"><span class="section-num">3</span> 核心理念与模型</div>
+
+    <div class="sub-title">「擅长 × 喜欢」四象限矩阵 — 产品灵魂</div>
+    <p>这是整个产品最核心的模型，贯穿所有功能设计。用户的每一个技能、兴趣和行为都会被映射到这四个象限。</p>
+
+    <div class="matrix">
+      <div class="matrix-cell m-green">
+        <h4>象限一：擅长 + 喜欢 ★★★</h4>
+        <p><strong>核心竞争力区域</strong>。这里是用户最应该投入资源深耕的领域，也是最有可能成就卓越事业的地方。平台重点引导用户<strong>识别、扩大、深化</strong>这一区域。</p>
+      </div>
+      <div class="matrix-cell m-blue">
+        <h4>象限二：擅长 + 不喜欢</h4>
+        <p><strong>谋生技能区域</strong>。用户可以靠它赚钱，但长期做会消耗动力。平台帮助用户意识到这类技能的变现价值，同时引导其思考是否愿意长期坚持。</p>
+      </div>
+      <div class="matrix-cell m-amber">
+        <h4>象限三：喜欢 + 不擅长</h4>
+        <p><strong>潜力发展区域</strong>。热情是最好的燃料。平台鼓励用户在此区域持续学习，通过资源推荐、路径规划帮助用户将兴趣转化为能力。</p>
+      </div>
+      <div class="matrix-cell m-red">
+        <h4>象限四：不擅长 + 不喜欢</h4>
+        <p><strong>规避减少区域</strong>。识别这些领域同样重要——及早放弃无效投入，节省生命资源。平台帮助用户坦然接受「有些事我就是不适合」。</p>
+      </div>
+    </div>
+
+    <div class="info-box amber">
+      <h4>Ikigai 理念融合</h4>
+      <p>产品借鉴日本「生き甲斐（Ikigai，生命意义）」模型：理想的事业是「你擅长的」「你喜欢的」「世界需要的」「可以变现的」四个圆的交集。平台逐步引导用户向这个交集收敛，而非一步到位。</p>
+    </div>
+
+    <div class="sub-title">成长的五个维度</div>
+    <div class="card-grid">
+      <div class="card"><strong style="color:var(--purple-600)">技能 &amp; 事业</strong>（核心）<br><span style="font-size:12px;color:var(--text-s)">技能识别、职业探索、路径规划</span></div>
+      <div class="card"><strong style="color:var(--teal-600)">身心健康</strong><br><span style="font-size:12px;color:var(--text-s)">体力、情绪、睡眠、能量管理</span></div>
+      <div class="card"><strong style="color:var(--blue-600)">心智与认知</strong><br><span style="font-size:12px;color:var(--text-s)">思维模式、价值观、决策能力</span></div>
+      <div class="card"><strong style="color:var(--amber-600)">社交关系</strong><br><span style="font-size:12px;color:var(--text-s)">人际网络、协作、导师关系</span></div>
+    </div>
+  </div>
+
+  <!-- 4. 技能与事业探索（核心） -->
+  <div class="section" id="s4">
+    <div class="section-title"><span class="section-num">4</span> 核心模块：技能 &amp; 事业探索 <span class="badge badge-core" style="margin-left:8px">核心</span></div>
+
+    <div class="info-box purple">
+      <h4>模块目标</h4>
+      <p>帮助用户系统性地发现自己「擅长且喜欢」的技能域，找到适合自己的事业方向，明确不适合的路径，避免浪费时间和精力。</p>
+    </div>
+
+    <div class="sub-title">4.1 技能雷达评测系统</div>
+    <ul class="feat-list">
+      <li>
+        <strong>多维度技能清单</strong>
+        <div class="feat-sub">涵盖认知类（分析、写作、创意、数学）、执行类（管理、协调、动手）、人际类（沟通、教导、领导）、技术类等 50+ 技能维度</div>
+      </li>
+      <li>
+        <strong>双轴评分机制</strong>
+        <div class="feat-sub">每个技能分别在「擅长度（1–10）」和「喜好度（1–10）」两个维度独立打分，生成二维坐标</div>
+      </li>
+      <li>
+        <strong>可视化雷达图</strong>
+        <div class="feat-sub">自动生成个人技能雷达图，颜色编码四象限区域，一目了然看出优势区和规避区</div>
+      </li>
+      <li>
+        <strong>行为验证问卷</strong>
+        <div class="feat-sub">避免自我偏差，通过具体情景题（「当你做 X 时，你感到…」）验证用户的主观评分</div>
+      </li>
+      <li>
+        <strong>技能进化追踪</strong>
+        <div class="feat-sub">每 3 个月提醒重新评测，展示技能象限的变化轨迹，可视化成长历程</div>
+      </li>
+    </ul>
+
+    <div class="sub-title">4.2 兴趣与事业探索引擎</div>
+    <ul class="feat-list">
+      <li>
+        <strong>职业匹配测评</strong>
+        <div class="feat-sub">基于用户的象限分布，智能推荐最匹配的职业方向（含主流职业 + 新兴职业 + 自由职业路径）</div>
+      </li>
+      <li>
+        <strong>行业地图</strong>
+        <div class="feat-sub">可视化呈现各行业所需的核心技能组合，用户可对比自身图谱找到最接近的行业入口</div>
+      </li>
+      <li>
+        <strong>「一天体验」探索栏</strong>
+        <div class="feat-sub">针对用户感兴趣但不熟悉的领域，提供模拟体验场景（视频/任务/问题），帮助用户低成本「试水」</div>
+      </li>
+      <li>
+        <strong>不适合清单</strong>
+        <div class="feat-sub">帮助用户记录并坦然接受不适合自己的方向，「删除选项」也是一种成长。附带「放弃理由」记录，避免日后反复纠结</div>
+      </li>
+      <li>
+        <strong>事业发展路径规划</strong>
+        <div class="feat-sub">针对确定方向的用户，提供 1年/3年/5年 路径规划模板，结合里程碑设置</div>
+      </li>
+    </ul>
+
+    <div class="sub-title">4.3 AI 个性化洞察</div>
+    <ul class="feat-list">
+      <li>
+        <strong>「你可能不知道的自己」报告</strong>
+        <div class="feat-sub">基于用户的全部数据，AI 定期生成一份深度洞察报告，揭示用户可能忽视的潜在优势</div>
+      </li>
+      <li>
+        <strong>技能组合价值分析</strong>
+        <div class="feat-sub">识别用户独特的技能组合（如「数据分析 + 设计 + 写作」），分析其在市场上的稀缺价值</div>
+      </li>
+      <li>
+        <strong>方向一致性检测</strong>
+        <div class="feat-sub">当用户的行为（打卡、学习内容）与其自述方向不一致时，系统温和提醒</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 5. 身心健康 -->
+  <div class="section" id="s5">
+    <div class="section-title"><span class="section-num">5</span> 身心健康模块</div>
+
+    <div class="info-box teal">
+      <h4>模块目标</h4>
+      <p>健康是一切成长的底层基础。该模块帮助用户建立可持续的身体与情绪管理系统，为技能和事业成长提供持久能量。</p>
+    </div>
+
+    <table>
+      <tr>
+        <th>子模块</th>
+        <th>核心功能</th>
+        <th>优先级</th>
+      </tr>
+      <tr>
+        <td><strong>能量管理</strong></td>
+        <td>每日能量水平记录（高/中/低）、识别能量高峰时段、与任务安排联动推荐</td>
+        <td><span class="badge badge-p0">P0</span></td>
+      </tr>
+      <tr>
+        <td><strong>情绪追踪</strong></td>
+        <td>每日情绪打点、情绪触发事件关联记录、情绪趋势图、月度情绪报告</td>
+        <td><span class="badge badge-p0">P0</span></td>
+      </tr>
+      <tr>
+        <td><strong>运动习惯</strong></td>
+        <td>运动类型与频率记录、目标设置与打卡、与情绪数据关联分析</td>
+        <td><span class="badge badge-p1">P1</span></td>
+      </tr>
+      <tr>
+        <td><strong>睡眠质量</strong></td>
+        <td>睡眠时长与质量主观评分、睡眠规律性分析、改善建议推送</td>
+        <td><span class="badge badge-p1">P1</span></td>
+      </tr>
+      <tr>
+        <td><strong>压力管理</strong></td>
+        <td>压力来源识别问卷、应对策略库、呼吸 / 冥想引导（基础版）</td>
+        <td><span class="badge badge-p2">P2</span></td>
+      </tr>
+    </table>
+
+    <div class="info-box teal">
+      <h4>与核心模块联动</h4>
+      <p>当用户在技能探索中发现某方向但长期低能量状态时，系统提示「身心状态可能影响你对这个方向的判断，建议先调整状态再做决策」。</p>
+    </div>
+  </div>
+
+  <!-- 6. 心智与认知 -->
+  <div class="section" id="s6">
+    <div class="section-title"><span class="section-num">6</span> 心智与认知模块</div>
+
+    <div class="info-box blue">
+      <h4>模块目标</h4>
+      <p>帮助用户认识并升级自己的思维模式、价值观和决策方式，从「做事努力」升级到「做对的事」。</p>
+    </div>
+
+    <ul class="feat-list">
+      <li>
+        <strong>价值观澄清工具</strong>
+        <div class="feat-sub">通过价值观排序练习（工具 / 卡牌 / 情境题），帮助用户明确「人生什么对我最重要」，与职业方向选择相互校验</div>
+      </li>
+      <li>
+        <strong>思维模式测评</strong>
+        <div class="feat-sub">识别用户的主要思维倾向（成长型 vs 固定型 / 系统思维 vs 线性思维 / 风险偏好等），附带改善练习</div>
+      </li>
+      <li>
+        <strong>决策日志</strong>
+        <div class="feat-sub">记录重要决策的过程与结果，定期回顾决策质量，识别个人决策偏差（确认偏误、沉没成本等）</div>
+      </li>
+      <li>
+        <strong>认知升级书单 / 资源</strong>
+        <div class="feat-sub">根据用户的思维测评结果，推荐针对性的书籍、文章、播客，而非通用推荐</div>
+      </li>
+      <li>
+        <strong>「信念盘点」功能</strong>
+        <div class="feat-sub">引导用户列出限制性信念（如「我不擅长数字」），提供认知重构方法和反驳练习</div>
+      </li>
+      <li>
+        <strong>反思日记</strong>
+        <div class="feat-sub">结构化引导（What / So What / Now What），支持每日/每周/每月三种节律，AI 提炼关键洞见</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 7. 技能与职业 -->
+  <div class="section" id="s7">
+    <div class="section-title"><span class="section-num">7</span> 技能与职业模块</div>
+
+    <div class="info-box amber">
+      <h4>模块说明</h4>
+      <p>这一模块是核心模块（第4节）的<strong>执行层</strong>，负责将探索结果转化为具体的学习计划、成就记录与职业路径管理。</p>
+    </div>
+
+    <ul class="feat-list">
+      <li>
+        <strong>个人技能图谱</strong>
+        <div class="feat-sub">可视化呈现用户已有技能、在学技能、目标技能，支持自由添加和分类管理</div>
+      </li>
+      <li>
+        <strong>学习计划生成器</strong>
+        <div class="feat-sub">针对「喜欢但不擅长」象限的技能，AI 自动生成分阶段学习路径（资源 + 时间 + 里程碑）</div>
+      </li>
+      <li>
+        <strong>成就档案</strong>
+        <div class="feat-sub">记录项目成果、获奖、完成的挑战，支持附件/截图，可一键导出为作品集或简历材料</div>
+      </li>
+      <li>
+        <strong>职业实验日志</strong>
+        <div class="feat-sub">记录「试水」某个职业方向的体验（信息访谈、兼职、副业），形成决策参考证据</div>
+      </li>
+      <li>
+        <strong>技能变现追踪</strong>
+        <div class="feat-sub">记录哪些技能实际产生了收入/机会，帮助用户了解市场对自身能力的真实反馈</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 8. 社交关系 -->
+  <div class="section" id="s8">
+    <div class="section-title"><span class="section-num">8</span> 社交关系模块</div>
+
+    <div class="info-box teal">
+      <h4>模块目标</h4>
+      <p>成长不是孤独的。帮助用户建立支持性的人际网络——找到同路人、连接导师、发展有质量的协作关系。</p>
+    </div>
+
+    <ul class="feat-list">
+      <li>
+        <strong>成长圈子匹配</strong>
+        <div class="feat-sub">根据用户的技能象限、兴趣方向、成长目标，匹配有相似轨迹或互补技能的用户，形成「成长小圈子」</div>
+      </li>
+      <li>
+        <strong>导师连接系统</strong>
+        <div class="feat-sub">有经验的用户可申请成为导师，展示自己的经历与可指导领域；新用户可按方向搜索导师并发起连接</div>
+      </li>
+      <li>
+        <strong>人际关系质量追踪</strong>
+        <div class="feat-sub">引导用户梳理关键人际关系（能量给予者 vs 能量消耗者），定期复盘关系健康度</div>
+      </li>
+      <li>
+        <strong>协作项目广场</strong>
+        <div class="feat-sub">用户可发布协作需求（如「寻找有运营能力的搭档做副业」），实现技能互补的连接</div>
+      </li>
+      <li>
+        <strong>成长打卡小组</strong>
+        <div class="feat-sub">3–8 人小组互相打卡、分享进展、督促执行，比单独打卡完成率高 40% 以上</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 9. 用户旅程 -->
+  <div class="section" id="s9">
+    <div class="section-title"><span class="section-num">9</span> 用户旅程设计</div>
+
+    <div class="journey">
+      <div class="journey-step">
+        <div class="journey-circle">注册<br>入门</div>
+        <div class="journey-label">快速注册，填写基本信息</div>
+      </div>
+      <div class="journey-arrow">›</div>
+      <div class="journey-step">
+        <div class="journey-circle">初始<br>评测</div>
+        <div class="journey-label">完成技能雷达 + 价值观测评</div>
+      </div>
+      <div class="journey-arrow">›</div>
+      <div class="journey-step">
+        <div class="journey-circle">探索<br>方向</div>
+        <div class="journey-label">查看四象限，探索匹配职业</div>
+      </div>
+      <div class="journey-arrow">›</div>
+      <div class="journey-step">
+        <div class="journey-circle">制定<br>计划</div>
+        <div class="journey-label">设定目标，生成成长路径</div>
+      </div>
+      <div class="journey-arrow">›</div>
+      <div class="journey-step">
+        <div class="journey-circle">日常<br>记录</div>
+        <div class="journey-label">习惯打卡、情绪记录、反思</div>
+      </div>
+      <div class="journey-arrow">›</div>
+      <div class="journey-step">
+        <div class="journey-circle">复盘<br>迭代</div>
+        <div class="journey-label">月度报告，更新象限图</div>
+      </div>
+    </div>
+
+    <div class="sub-title">关键体验节点</div>
+    <table>
+      <tr>
+        <th>节点</th>
+        <th>设计要求</th>
+        <th>成功标准</th>
+      </tr>
+      <tr>
+        <td>首次测评</td>
+        <td>10–15 分钟内完成，不枯燥，结果即时呈现且有「惊喜感」</td>
+        <td>完成率 &gt; 70%，分享率 &gt; 30%</td>
+      </tr>
+      <tr>
+        <td>首次「顿悟时刻」</td>
+        <td>测评结果要让用户感到「这说的是我」，有共鸣、有洞察</td>
+        <td>结果页停留时间 &gt; 3 分钟</td>
+      </tr>
+      <tr>
+        <td>第一周留存</td>
+        <td>在用户完成测评后，立即引导完成第一个具体行动（写一条成就记录 / 探索一个方向）</td>
+        <td>第 7 日留存率 &gt; 45%</td>
+      </tr>
+      <tr>
+        <td>月度复盘</td>
+        <td>自动生成月度报告，高亮「这个月你的变化」，激励持续使用</td>
+        <td>月活留存率 &gt; 35%</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 10. 功能优先级 -->
+  <div class="section" id="s10">
+    <div class="section-title"><span class="section-num">10</span> 功能优先级总览</div>
+
+    <table>
+      <tr>
+        <th>功能</th>
+        <th>所属模块</th>
+        <th>优先级</th>
+        <th>说明</th>
+      </tr>
+      <tr>
+        <td>技能双轴评分 + 雷达图</td>
+        <td>核心</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>产品核心差异化功能</td>
+      </tr>
+      <tr>
+        <td>四象限矩阵可视化</td>
+        <td>核心</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>核心价值呈现</td>
+      </tr>
+      <tr>
+        <td>职业方向匹配推荐</td>
+        <td>核心</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>用户最直接的诉求</td>
+      </tr>
+      <tr>
+        <td>不适合清单</td>
+        <td>核心</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>差异化功能，市场罕见</td>
+      </tr>
+      <tr>
+        <td>情绪追踪 + 能量记录</td>
+        <td>身心健康</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>日活核心，低门槛操作</td>
+      </tr>
+      <tr>
+        <td>反思日记（结构化）</td>
+        <td>心智认知</td>
+        <td><span class="badge badge-p0">P0 必做</span></td>
+        <td>高价值日活功能</td>
+      </tr>
+      <tr>
+        <td>价值观澄清工具</td>
+        <td>心智认知</td>
+        <td><span class="badge badge-p1">P1 重要</span></td>
+        <td>与核心模块深度联动</td>
+      </tr>
+      <tr>
+        <td>个人技能图谱</td>
+        <td>技能职业</td>
+        <td><span class="badge badge-p1">P1 重要</span></td>
+        <td>成长可视化</td>
+      </tr>
+      <tr>
+        <td>成就档案</td>
+        <td>技能职业</td>
+        <td><span class="badge badge-p1">P1 重要</span></td>
+        <td>有实用价值（简历材料）</td>
+      </tr>
+      <tr>
+        <td>成长小组打卡</td>
+        <td>社交</td>
+        <td><span class="badge badge-p1">P1 重要</span></td>
+        <td>显著提升留存</td>
+      </tr>
+      <tr>
+        <td>AI 洞察报告</td>
+        <td>核心</td>
+        <td><span class="badge badge-p1">P1 重要</span></td>
+        <td>数据积累到一定程度后推出</td>
+      </tr>
+      <tr>
+        <td>导师连接</td>
+        <td>社交</td>
+        <td><span class="badge badge-p2">P2 可选</span></td>
+        <td>需要用户基数</td>
+      </tr>
+      <tr>
+        <td>协作项目广场</td>
+        <td>社交</td>
+        <td><span class="badge badge-p2">P2 可选</span></td>
+        <td>二期功能</td>
+      </tr>
+      <tr>
+        <td>呼吸 / 冥想引导</td>
+        <td>身心健康</td>
+        <td><span class="badge badge-p2">P2 可选</span></td>
+        <td>与主业关联度较低</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 11. 技术架构建议 -->
+  <div class="section" id="s11">
+    <div class="section-title"><span class="section-num">11</span> 技术架构建议</div>
+
+    <div class="card-grid">
+      <div class="info-box blue">
+        <h4>前端</h4>
+        <ul>
+          <li>React / Vue 3（Web 端）</li>
+          <li>React Native / Flutter（移动端）</li>
+          <li>可视化：ECharts / D3.js（雷达图、路径图）</li>
+          <li>PWA 支持（离线打卡）</li>
+        </ul>
+      </div>
+      <div class="info-box teal">
+        <h4>后端</h4>
+        <ul>
+          <li>Node.js / Python FastAPI</li>
+          <li>PostgreSQL（用户数据 + 评测记录）</li>
+          <li>Redis（会话 + 推送缓存）</li>
+          <li>RESTful API + WebSocket（实时社交）</li>
+        </ul>
+      </div>
+      <div class="info-box purple">
+        <h4>AI 能力</h4>
+        <ul>
+          <li>大语言模型 API（洞察报告生成）</li>
+          <li>推荐算法（职业匹配、资源推荐）</li>
+          <li>NLP（反思日记分析）</li>
+        </ul>
+      </div>
+      <div class="info-box amber">
+        <h4>数据与隐私</h4>
+        <ul>
+          <li>用户数据加密存储</li>
+          <li>数据导出权（用户拥有数据所有权）</li>
+          <li>隐私设置（公开 / 仅自己 / 小组可见）</li>
+          <li>GDPR 合规</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. 分期规划 -->
+  <div class="section" id="s12">
+    <div class="section-title"><span class="section-num">12</span> 产品分期规划</div>
+
+    <div class="phase-row">
+      <div class="phase-label">MVP<br>0–3 个月</div>
+      <div class="phase-content">
+        <p><strong>核心验证：</strong>技能双轴评测 + 四象限雷达图 + 职业方向匹配 + 情绪能量记录 + 基础反思日记。目标：验证核心「测评-顿悟」体验，建立种子用户群。</p>
+      </div>
+    </div>
+    <div class="phase-row">
+      <div class="phase-label">一期<br>3–6 个月</div>
+      <div class="phase-content">
+        <p><strong>成长闭环：</strong>不适合清单 + 成就档案 + 个人技能图谱 + 价值观澄清 + 成长小组打卡 + 月度报告。目标：形成完整的「探索-记录-复盘」闭环，提升留存。</p>
+      </div>
+    </div>
+    <div class="phase-row">
+      <div class="phase-label">二期<br>6–12 个月</div>
+      <div class="phase-content">
+        <p><strong>智能化 + 社交：</strong>AI 洞察报告 + 导师连接 + 行业地图 + 学习路径生成器 + 协作项目广场。目标：AI 差异化 + 社区效应形成。</p>
+      </div>
+    </div>
+    <div class="phase-row">
+      <div class="phase-label">三期<br>12 个月+</div>
+      <div class="phase-content">
+        <p><strong>生态扩展：</strong>移动 App + 职场技能测评（企业版）+ 开放 API + 导师付费课程 + 海外市场。目标：商业变现，构建成长生态。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 13. 成功指标 -->
+  <div class="section" id="s13">
+    <div class="section-title"><span class="section-num">13</span> 成功指标（KPIs）</div>
+
+    <table>
+      <tr>
+        <th>指标类型</th>
+        <th>具体指标</th>
+        <th>MVP 目标</th>
+        <th>一期目标</th>
+      </tr>
+      <tr>
+        <td><strong>激活</strong></td>
+        <td>注册后完成测评率</td>
+        <td>&gt; 65%</td>
+        <td>&gt; 75%</td>
+      </tr>
+      <tr>
+        <td><strong>留存</strong></td>
+        <td>次日留存率</td>
+        <td>&gt; 35%</td>
+        <td>&gt; 40%</td>
+      </tr>
+      <tr>
+        <td><strong>留存</strong></td>
+        <td>30日留存率</td>
+        <td>&gt; 20%</td>
+        <td>&gt; 30%</td>
+      </tr>
+      <tr>
+        <td><strong>参与</strong></td>
+        <td>周活跃用户比例</td>
+        <td>&gt; 40%</td>
+        <td>&gt; 50%</td>
+      </tr>
+      <tr>
+        <td><strong>核心价值</strong></td>
+        <td>「发现了适合方向」用户比例（月度问卷）</td>
+        <td>&gt; 30%</td>
+        <td>&gt; 50%</td>
+      </tr>
+      <tr>
+        <td><strong>传播</strong></td>
+        <td>测评结果分享率</td>
+        <td>&gt; 25%</td>
+        <td>&gt; 35%</td>
+      </tr>
+      <tr>
+        <td><strong>满意度</strong></td>
+        <td>NPS（净推荐值）</td>
+        <td>&gt; 30</td>
+        <td>&gt; 45</td>
+      </tr>
+    </table>
+
+    <div class="info-box green">
+      <h4>北极星指标</h4>
+      <p>每月「对自己的方向更清晰」的用户数量（通过月度回访问卷确认）。这才是真正能体现产品价值的核心指标，而非单纯的日活数。</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>个人成长网站 PRD v1.0 · 2026-07-01</p>
+    <p style="margin-top:4px">本文档为初稿，后续根据用户研究、竞品分析、技术评估持续迭代更新。</p>
+  </footer>
+
+</div>
+</body>
+</html>

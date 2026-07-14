@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrowthPath 技术架构设计文档</title>
+<style>
+:root { --purple-50:#EEEDFE; --purple-200:#AFA9EC; --purple-600:#534AB7; --purple-800:#3C3489; --teal-50:#E1F5EE; --teal-600:#0F6E56; --teal-800:#085041; --blue-50:#E6F1FB; --blue-600:#185FA5; --blue-800:#0C447C; --amber-50:#FAEEDA; --amber-600:#854F0B; --amber-200:#FAC775; --green-50:#EAF3DE; --green-600:#3B6D11; --green-800:#27500A; --red-50:#FCEBEB; --red-600:#A32D2D; --gray-50:#F1EFE8; --gray-100:#D3D1C7; --gray-600:#5F5E5A; --gray-800:#444441; --text:#2C2C2A; --text-s:#5F5E5A; --radius:10px; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Helvetica Neue',sans-serif; font-size:14px; line-height:1.7; color:var(--text); background:#fafaf8; padding:0 0 60px; }
+.doc-header { background:var(--purple-600); color:#fff; padding:40px 48px 32px; }
+.doc-header .tag { font-size:11px; letter-spacing:.08em; opacity:.7; margin-bottom:8px; }
+.doc-header h1 { font-size:26px; font-weight:600; margin-bottom:8px; }
+.doc-header .subtitle { font-size:14px; opacity:.8; }
+.meta-row { display:flex; gap:24px; margin-top:20px; flex-wrap:wrap; }
+.meta-item { font-size:12px; opacity:.75; }
+.meta-item span { opacity:1; font-weight:500; }
+.container { max-width:960px; margin:0 auto; padding:0 24px; }
+.toc-card { background:var(--purple-50); border:0.5px solid var(--purple-200); border-radius:var(--radius); padding:20px 24px; margin:32px 0 0; }
+.toc-card h3 { font-size:13px; font-weight:500; color:var(--purple-800); margin-bottom:12px; }
+.toc-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px,1fr)); gap:6px; }
+.toc-item { font-size:13px; color:var(--purple-600); text-decoration:none; padding:4px 0; }
+.toc-item:hover { text-decoration:underline; }
+.section { margin-top:40px; }
+.section-title { display:flex; align-items:center; gap:10px; font-size:18px; font-weight:600; color:var(--text); padding-bottom:10px; border-bottom:2px solid var(--gray-100); margin-bottom:20px; }
+.section-num { display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:50%; background:var(--purple-600); color:#fff; font-size:13px; font-weight:600; flex-shrink:0; }
+.sub-title { font-size:15px; font-weight:500; margin:24px 0 10px; color:var(--text); }
+.card { background:#fff; border:0.5px solid var(--gray-100); border-radius:var(--radius); padding:18px 20px; margin-bottom:12px; }
+.card-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px,1fr)); gap:12px; }
+.info-box { border-radius:var(--radius); padding:14px 18px; margin-bottom:10px; }
+.info-box.purple { background:var(--purple-50); border-left:3px solid var(--purple-600); }
+.info-box.teal   { background:var(--teal-50);   border-left:3px solid var(--teal-600); }
+.info-box.blue   { background:var(--blue-50);   border-left:3px solid var(--blue-600); }
+.info-box.amber  { background:var(--amber-50);  border-left:3px solid var(--amber-600); }
+.info-box.red    { background:var(--red-50);    border-left:3px solid var(--red-600); }
+.info-box h4 { font-size:13px; font-weight:500; margin-bottom:6px; }
+.info-box p,.info-box li { font-size:13px; color:var(--text-s); }
+.info-box ul { padding-left:16px; }
+.info-box li { margin-bottom:3px; }
+table { width:100%; border-collapse:collapse; font-size:13px; margin-bottom:12px; }
+th { background:var(--gray-50); font-weight:500; padding:9px 12px; text-align:left; border:0.5px solid var(--gray-100); }
+td { padding:8px 12px; border:0.5px solid var(--gray-100); vertical-align:top; }
+tr:hover td { background:#fafaf8; }
+.badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:500; }
+.badge-p0 { background:var(--red-50); color:var(--red-600); }
+.badge-p1 { background:var(--amber-50); color:var(--amber-600); }
+.badge-p2 { background:var(--green-50); color:var(--green-600); }
+.badge-core { background:var(--purple-50); color:var(--purple-600); }
+pre { background:#1e1e1e; color:#d4d4d4; border-radius:8px; padding:16px 20px; overflow-x:auto; font-family:'Cascadia Code','Fira Code',Consolas,monospace; font-size:13px; line-height:1.6; margin-bottom:12px; }
+code { font-family:'Cascadia Code','Fira Code',Consolas,monospace; font-size:13px; }
+pre.sql-keyword { color:#569cd6; }
+.arch-diagram { background:var(--gray-50); border:0.5px solid var(--gray-100); border-radius:var(--radius); padding:24px; text-align:center; margin-bottom:12px; overflow-x:auto; }
+.arch-row { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:12px; }
+.arch-box { border-radius:8px; padding:12px 16px; min-width:120px; }
+.arch-box h5 { font-size:12px; font-weight:500; margin-bottom:4px; }
+.arch-box p { font-size:11px; opacity:.8; }
+.arch-client { background:var(--blue-50); border:0.5px solid var(--blue-600); color:var(--blue-800); }
+.arch-gateway { background:var(--amber-50); border:0.5px solid var(--amber-600); color:var(--amber-600); }
+.arch-service { background:var(--purple-50); border:0.5px solid var(--purple-600); color:var(--purple-800); }
+.arch-db { background:var(--teal-50); border:0.5px solid var(--teal-600); color:var(--teal-800); }
+.arch-cache { background:var(--red-50); border:0.5px solid var(--red-600); color:var(--red-600); }
+.arch-arrow { font-size:18px; color:var(--gray-600); display:flex; align-items:center; }
+.method { display:inline-block; padding:1px 6px; border-radius:3px; font-size:11px; font-weight:600; font-family:monospace; }
+.method.get { background:#e6f7e6; color:#1a7a1a; }
+.method.post { background:#e6f0ff; color:#1a5fcc; }
+.method.put { background:#fff3e0; color:#cc6600; }
+.method.delete { background:#ffe6e6; color:#cc0000; }
+.api-card { background:#fff; border:0.5px solid var(--gray-100); border-radius:var(--radius); margin-bottom:12px; overflow:hidden; }
+.api-header { padding:12px 16px; background:var(--gray-50); display:flex; align-items:center; gap:10px; }
+.api-header h4 { font-size:14px; font-weight:500; }
+.api-body { padding:16px; font-size:13px; }
+.api-table { width:100%; }
+.api-table th { width:25%; }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="tag">TECHNICAL ARCHITECTURE DOCUMENT</div>
+  <h1>GrowthPath 技术架构设计文档</h1>
+  <div class="subtitle">前端 Vue 3 + TypeScript / 后端 Node.js + Express + TypeScript / 数据库 MySQL</div>
+  <div class="meta-row">
+    <div class="meta-item">版本 <span>v1.0</span></div>
+    <div class="meta-item">日期 <span>2026-07-02</span></div>
+    <div class="meta-item">作者 <span>Backend Architect</span></div>
+    <div class="meta-item">状态 <span>待评审</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- TOC -->
+<div class="toc-card">
+  <h3>文档目录</h3>
+  <div class="toc-grid">
+    <a href="#s1" class="toc-item">1. 系统架构总览</a>
+    <a href="#s2" class="toc-item">2. 技术选型详情</a>
+    <a href="#s3" class="toc-item">3. 项目结构设计</a>
+    <a href="#s4" class="toc-item">4. 数据库设计</a>
+    <a href="#s5" class="toc-item">5. API 接口设计</a>
+    <a href="#s6" class="toc-item">6. 职业推荐引擎</a>
+    <a href="#s7" class="toc-item">7. 认证与安全</a>
+    <a href="#s8" class="toc-item">8. 部署方案</a>
+    <a href="#s9" class="toc-item">9. 性能与监控</a>
+    <a href="#s10" class="toc-item">10. 演进路线图</a>
+  </div>
+</div>
+
+<!-- ===== 1. SYSTEM ARCHITECTURE ===== -->
+<div class="section" id="s1">
+  <div class="section-title"><span class="section-num">1</span> 系统架构总览</div>
+
+  <div class="info-box purple">
+    <h4>架构决策</h4>
+    <p>本系统采用 <strong>单体应用 + 模块化分层</strong> 架构（Monolith / Layered Architecture），而非微服务。理由：MVP 阶段团队规模小、业务逻辑内聚性高、运维成本要低。当用户量突破 10 万后可拆分为独立部署单元。</p>
+  </div>
+
+  <div class="arch-diagram">
+    <div style="font-size:14px;font-weight:500;color:var(--text);margin-bottom:16px;">GrowthPath 系统架构图</div>
+
+    <div class="arch-row">
+      <div class="arch-box arch-client"><h5>Vue 3 SPA</h5><p>Vite + TypeScript<br/>Pinia 状态管理<br/>Vue Router</p></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box arch-gateway"><h5>Nginx</h5><p>反向代理<br/>静态资源<br/>SSL 终结</p></div>
+    </div>
+
+    <div class="arch-arrow" style="justify-content:center;">↓</div>
+
+    <div class="arch-row">
+      <div class="arch-box arch-service">
+        <h5>Express API Server</h5>
+        <p style="margin-bottom:6px;">层架构：</p>
+        <p>Middleware → Controller</p>
+        <p>→ Service → Repository</p>
+        <p style="margin-top:6px;">JWT 认证 · 参数校验</p>
+        <p>推荐引擎 · 日志记录</p>
+      </div>
+    </div>
+
+    <div class="arch-arrow" style="justify-content:center;">↓</div>
+
+    <div class="arch-row">
+      <div class="arch-box arch-db"><h5>MySQL 8.0</h5><p>用户数据<br/>评测结果<br/>技能体系<br/>职业映射</p></div>
+      <div class="arch-box arch-cache"><h5>Redis</h5><p>Session 缓存<br/>评测结果缓存<br/>Rate limiter</p></div>
+    </div>
+  </div>
+
+  <div class="info-box teal">
+    <h4>为什么选这个架构而不是 Next.js + Supabase？</h4>
+    <p>你已明确前端要用 Vue 3（不是 React），后端要用 Express + TS + MySQL。这是一个经典的「前端 SPA + 后端 REST API」架构，部署和运维都非常成熟，招聘成本也低。</p>
+  </div>
+
+  <table>
+    <tr><th style="width:160px">架构维度</th><th>选型</th><th>理由</th></tr>
+    <tr><td><strong>架构模式</strong></td><td>Monolith / Layered</td><td>业务内聚、运维简单、小团队友好</td></tr>
+    <tr><td><strong>通信方式</strong></td><td>REST over HTTPS</td><td>成熟通用、工具链完善、缓存友好</td></tr>
+    <tr><td><strong>数据模式</strong></td><td>CRUD + 读优化</td><td>评测数据以写为主、报告以读为主</td></tr>
+    <tr><td><strong>部署方式</strong></td><td>单机 Nginx + PM2</td><td>MVP 阶段单实例足够，后续可水平扩展</td></tr>
+    <tr><td><strong>认证方式</strong></td><td>JWT (Access + Refresh Token)</td><td>无状态、可扩展、前后端分离最优</td></tr>
+  </table>
+</div>
+
+<!-- ===== 2. TECH STACK ===== -->
+<div class="section" id="s2">
+  <div class="section-title"><span class="section-num">2</span> 技术选型详情</div>
+
+  <table>
+    <tr><th style="width:120px">层次</th><th style="width:180px">技术</th><th style="width:100px">版本</th><th>用途</th></tr>
+    <tr><td>前端框架</td><td><strong>Vue 3</strong></td><td>3.5+</td><td>Composition API、响应式数据绑定</td></tr>
+    <tr><td>前端语言</td><td><strong>TypeScript</strong></td><td>5.5+</td><td>类型安全、IDE 智能提示</td></tr>
+    <tr><td>构建工具</td><td><strong>Vite</strong></td><td>6.x</td><td>极速 HMR、ESM 原生支持</td></tr>
+    <tr><td>状态管理</td><td><strong>Pinia</strong></td><td>2.x</td><td>评测状态、用户会话管理</td></tr>
+    <tr><td>路由</td><td><strong>Vue Router</strong></td><td>4.x</td><td>SPA 页面路由</td></tr>
+    <tr><td>图表</td><td><strong>Chart.js</strong></td><td>4.x</td><td>气泡图、雷达图</td></tr>
+    <tr><td>HTTP 客户端</td><td><strong>Axios</strong></td><td>1.x</td><td>API 请求、拦截器、JWT 注入</td></tr>
+    <tr><td>CSS 方案</td><td><strong>SCSS</strong></td><td>—</td><td>设计令牌、工具类、组件样式</td></tr>
+    <tr class="row-sep"><td>后端框架</td><td><strong>Express</strong></td><td>4.x</td><td>HTTP 路由、中间件链</td></tr>
+    <tr><td>后端语言</td><td><strong>TypeScript</strong></td><td>5.5+</td><td>编译时检查、接口定义</td></tr>
+    <tr><td>ORM</td><td><strong>Knex.js</strong></td><td>3.x</td><td>查询构建器、迁移管理、种子数据</td></tr>
+    <tr><td>认证</td><td><strong>jsonwebtoken + bcrypt</strong></td><td>—</td><td>JWT 签发验证、密码哈希</td></tr>
+    <tr><td>校验</td><td><strong>Zod</strong></td><td>3.x</td><td>请求体校验、类型推导</td></tr>
+    <tr><td>日志</td><td><strong>Pino</strong></td><td>9.x</td><td>结构化日志、低开销</td></tr>
+    <tr><td>测试</td><td><strong>Vitest + Supertest</strong></td><td>—</td><td>单元测试 + API 集成测试</td></tr>
+    <tr class="row-sep"><td>数据库</td><td><strong>MySQL</strong></td><td>8.0+</td><td>主数据存储、ACID 事务</td></tr>
+    <tr><td>缓存</td><td><strong>Redis</strong></td><td>7.x</td><td>Session、评测结果缓存、rate limit</td></tr>
+    <tr><td>代理</td><td><strong>Nginx</strong></td><td>1.25+</td><td>反向代理、静态资源、SSL</td></tr>
+    <tr><td>进程管理</td><td><strong>PM2</strong></td><td>5.x</td><td>Node 进程守护、集群模式</td></tr>
+  </table>
+
+  <div class="info-box teal">
+    <h4>为什么选 Knex.js 而不是 Prisma / TypeORM？</h4>
+    <p><strong>Prisma：</strong>与 MySQL 搭配时需要额外桥接层，且生成的 SQL 在大表 join 场景不够优化。</p>
+    <p><strong>TypeORM：</strong>装饰器模式与 TS 耦合过紧，Active Record 模式容易写出难以调试的代码。</p>
+    <p><strong>Knex.js：</strong>查询构建器，SQL 可控性好、迁移工具成熟、TypeScript 类型推断和 Prisma 一样好（通过 knex-types）。适合本项目中大量聚合查询（评测统计、技能画像）的场景。</p>
+  </div>
+</div>
+
+<!-- ===== 3. PROJECT STRUCTURE ===== -->
+<div class="section" id="s3">
+  <div class="section-title"><span class="section-num">3</span> 项目结构设计</div>
+
+<pre style="font-size:12px;">
+growthpath/
+├── frontend/                     # Vue 3 SPA
+│   ├── src/
+│   │   ├── assets/              # 静态资源（字体、图片）
+│   │   ├── components/          # 通用组件
+│   │   │   ├── layout/          # 布局组件（侧边栏、导航）
+│   │   │   ├── assessment/      # 评测组件（卡片、进度条、滑块）
+│   │   │   ├── report/          # 报告组件（图表、推荐列表）
+│   │   │   └── common/          # 按钮、输入框、Toast
+│   │   ├── views/               # 页面级组件
+│   │   │   ├── WelcomeView.vue
+│   │   │   ├── AssessmentView.vue
+│   │   │   ├── ReportView.vue
+│   │   │   └── AvoidListView.vue
+│   │   ├── stores/              # Pinia stores
+│   │   │   ├── auth.ts          # 用户认证状态
+│   │   │   ├── assessment.ts    # 评测数据状态
+│   │   │   └── report.ts        # 报告数据状态
+│   │   ├── api/                 # Axios 封装
+│   │   │   ├── client.ts        # 实例 + 拦截器
+│   │   │   ├── auth.ts          # 登录注册 API
+│   │   │   ├── assessment.ts    # 评测 API
+│   │   │   └── report.ts        # 报告 API
+│   │   ├── router/              # Vue Router 配置
+│   │   ├── styles/              # 全局 SCSS 变量
+│   │   ├── types/               # TS 类型定义
+│   │   ├── App.vue
+│   │   └── main.ts
+│   ├── vite.config.ts
+│   ├── tsconfig.json
+│   └── package.json
+│
+├── backend/                      # Express API Server
+│   ├── src/
+│   │   ├── config/              # 环境变量、数据库连接
+│   │   │   ├── database.ts      # Knex 实例
+│   │   │   ├── redis.ts         # Redis 客户端
+│   │   │   └── env.ts           # 环境变量校验
+│   │   ├── middleware/          # Express 中间件
+│   │   │   ├── auth.ts          # JWT 验证
+│   │   │   ├── validate.ts      # Zod 校验
+│   │   │   ├── rateLimit.ts     # 频率限制
+│   │   │   └── errorHandler.ts  # 全局错误处理
+│   │   ├── modules/             # 业务模块（分层内聚）
+│   │   │   ├── auth/            # 认证模块
+│   │   │   │   ├── auth.controller.ts
+│   │   │   │   ├── auth.service.ts
+│   │   │   │   ├── auth.repository.ts
+│   │   │   │   ├── auth.schema.ts      # Zod 校验
+│   │   │   │   └── auth.types.ts       # 类型定义
+│   │   │   ├── assessment/      # 评测模块
+│   │   │   ├── report/          # 报告模块
+│   │   │   ├── avoid/           # 不适合清单模块
+│   │   │   └── skills/          # 技能体系模块
+│   │   ├── shared/              # 共享工具
+│   │   │   ├── errors.ts        # 自定义错误类
+│   │   │   ├── response.ts      # 统一响应格式
+│   │   │   └── logger.ts        # Pino 实例
+│   │   ├── engine/              # 推荐引擎
+│   │   │   ├── matcher.ts       # 技能-职业匹配
+│   │   │   └── quadrant.ts      # 四象限分类
+│   │   ├── app.ts               # Express 初始化
+│   │   └── server.ts            # 启动入口
+│   ├── migrations/              # Knex 数据库迁移
+│   ├── seeds/                   # 种子数据
+│   ├── tests/                   # 测试文件
+│   ├── knexfile.ts
+│   ├── tsconfig.json
+│   └── package.json
+│
+├── docs/                        # 文档
+└── docker-compose.yml           # 本地开发环境（MySQL + Redis）
+</pre>
+</div>
+
+<!-- ===== 4. DATABASE ===== -->
+<div class="section" id="s4">
+  <div class="section-title"><span class="section-num">4</span> 数据库设计</div>
+
+  <div class="info-box teal">
+    <h4>设计原则</h4>
+    <ul>
+      <li>所有主键使用 UUID v4，防爬虫、可离线生成、分布式友好</li>
+      <li>软删除（deleted_at）保护用户数据可恢复</li>
+      <li>评测相关表使用复合索引优化四象限查询（prof + enjoy）</li>
+      <li>JSON 字段存储灵活的维度数据，避免 EAV 反模式</li>
+      <li>所有时间字段使用 TIMESTAMP 类型，自动更新</li>
+    </ul>
+  </div>
+
+  <div class="sub-title">4.1 ER 关系图</div>
+  <div class="arch-diagram" style="font-size:12px;text-align:left;line-height:2;">
+  <strong>users</strong> (1) ───────< (N) <strong>user_assessments</strong> (N) >─────── (1) <strong>users</strong><br/>
+  <strong>user_assessments</strong> (1) ───< (N) <strong>user_skill_ratings</strong><br/>
+  <strong>user_assessments</strong> (1) ───< (N) <strong>user_statement_answers</strong><br/>
+  <strong>user_skill_ratings</strong> (N) >─── (1) <strong>skills</strong><br/>
+  <strong>skills</strong> (N) >─── (1) <strong>skill_categories</strong><br/>
+  <strong>user_statement_answers</strong> (N) >─── (1) <strong>behavioral_statements</strong><br/>
+  <strong>behavioral_statements</strong> (N) >───< (N) <strong>statement_skill_mapping</strong> (N) <───> (N) <strong>skills</strong><br/>
+  <strong>users</strong> (1) ───< (N) <strong>user_avoid_items</strong><br/>
+  <strong>career_paths</strong> (N) <───> (N) <strong>career_skill_mapping</strong> (N) <───> (N) <strong>skills</strong>
+  </div>
+
+  <div class="sub-title">4.2 用户与认证表</div>
+
+<pre>-- ===== 用户表 =====
+CREATE TABLE users (
+  id              CHAR(36)     PRIMARY KEY,
+  email           VARCHAR(255) NOT NULL,
+  password_hash   VARCHAR(255) NOT NULL,           -- bcrypt, cost=12
+  nickname        VARCHAR(60)  NOT NULL,
+  avatar_url      VARCHAR(512) NULL,
+  role            ENUM('user','admin') NOT NULL DEFAULT 'user',
+  created_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  deleted_at      TIMESTAMP    NULL,
+
+  UNIQUE INDEX idx_users_email (email),
+  INDEX idx_users_created_at (created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== Refresh Token 表 =====
+CREATE TABLE refresh_tokens (
+  id              CHAR(36)     PRIMARY KEY,
+  user_id         CHAR(36)     NOT NULL,
+  token_hash      VARCHAR(255) NOT NULL,           -- SHA-256 hash of the refresh token
+  device_info     VARCHAR(255) NULL,               -- 设备标识
+  expires_at      TIMESTAMP    NOT NULL,
+  revoked_at      TIMESTAMP    NULL,
+  created_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+  INDEX idx_rt_user_id (user_id),
+  INDEX idx_rt_expires (expires_at),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+</pre>
+
+  <div class="sub-title">4.3 技能体系表（只读数据）</div>
+
+<pre>-- ===== 技能分类 =====
+CREATE TABLE skill_categories (
+  id              CHAR(36)     PRIMARY KEY,
+  name            VARCHAR(30)  NOT NULL,           -- '认知思维','技术工具','人际协作','创意表达','执行行动'
+  sort_order      TINYINT      NOT NULL DEFAULT 0,
+  description     VARCHAR(200) NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 技能定义 =====
+CREATE TABLE skills (
+  id              CHAR(36)     PRIMARY KEY,
+  category_id     CHAR(36)     NOT NULL,
+  name            VARCHAR(30)  NOT NULL,           -- '逻辑分析','编程开发','沟通表达',...
+  description     VARCHAR(200) NULL,
+  sort_order      TINYINT      NOT NULL DEFAULT 0,
+  is_active       BOOLEAN      NOT NULL DEFAULT TRUE,
+
+  INDEX idx_skills_category (category_id),
+  FOREIGN KEY (category_id) REFERENCES skill_categories(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 行为描述语句 =====
+CREATE TABLE behavioral_statements (
+  id              CHAR(36)     PRIMARY KEY,
+  category_id     CHAR(36)     NOT NULL,
+  text            VARCHAR(300) NOT NULL,           -- '我经常能发现不同事情之间的规律和联系'
+  sort_order      SMALLINT     NOT NULL DEFAULT 0,
+  is_active       BOOLEAN      NOT NULL DEFAULT TRUE,
+
+  INDEX idx_bs_category (category_id),
+  FOREIGN KEY (category_id) REFERENCES skill_categories(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 语句-技能映射（多对多） =====
+CREATE TABLE statement_skill_mapping (
+  id              CHAR(36)     PRIMARY KEY,
+  statement_id    CHAR(36)     NOT NULL,
+  skill_id        CHAR(36)     NOT NULL,
+  weight          DECIMAL(3,2) NOT NULL DEFAULT 1.00,  -- 该语句对该技能的贡献权重
+
+  UNIQUE INDEX idx_ssm_unique (statement_id, skill_id),
+  FOREIGN KEY (statement_id) REFERENCES behavioral_statements(id),
+  FOREIGN KEY (skill_id) REFERENCES skills(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+</pre>
+
+  <div class="sub-title">4.4 评测数据表</div>
+
+<pre>-- ===== 用户评测记录（一次完整的评测为一个 assessment） =====
+CREATE TABLE user_assessments (
+  id              CHAR(36)     PRIMARY KEY,
+  user_id         CHAR(36)     NOT NULL,
+  version         VARCHAR(10)  NOT NULL DEFAULT '1.0',  -- 评测版本号，便于题库更新
+  mode            ENUM('quick','mode2') NOT NULL DEFAULT 'quick',  -- quick=行为卡片,mode2=专家模式
+  completed_at    TIMESTAMP    NULL,                   -- 完成时间（null=进行中）
+  created_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+
+  INDEX idx_ua_user (user_id, created_at),
+  INDEX idx_ua_completed (user_id, completed_at),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 语句回答（行为卡片模式） =====
+CREATE TABLE user_statement_answers (
+  id              CHAR(36)     PRIMARY KEY,
+  assessment_id   CHAR(36)     NOT NULL,
+  statement_id    CHAR(36)     NOT NULL,
+  proficiency     TINYINT      NOT NULL CHECK (proficiency BETWEEN 1 AND 5),  -- 1-5
+  enjoyment       TINYINT      NOT NULL CHECK (enjoyment BETWEEN 1 AND 5),    -- 1-5
+
+  UNIQUE INDEX idx_usa_unique (assessment_id, statement_id),
+  FOREIGN KEY (assessment_id) REFERENCES user_assessments(id) ON DELETE CASCADE,
+  FOREIGN KEY (statement_id) REFERENCES behavioral_statements(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 技能评分（聚合结果 / 专家模式直接评分） =====
+CREATE TABLE user_skill_ratings (
+  id              CHAR(36)     PRIMARY KEY,
+  assessment_id   CHAR(36)     NOT NULL,
+  skill_id        CHAR(36)     NOT NULL,
+  proficiency     TINYINT      NOT NULL CHECK (proficiency BETWEEN 1 AND 10),  -- 1-10
+  enjoyment       TINYINT      NOT NULL CHECK (enjoyment BETWEEN 1 AND 10),    -- 1-10
+  source          ENUM('computed','manual') NOT NULL DEFAULT 'computed',  -- computed=语句聚合, manual=专家模式
+
+  UNIQUE INDEX idx_usr_unique (assessment_id, skill_id),
+  INDEX idx_usr_quadrant (assessment_id, proficiency, enjoyment),  -- 四象限查询加速
+  FOREIGN KEY (assessment_id) REFERENCES user_assessments(id) ON DELETE CASCADE,
+  FOREIGN KEY (skill_id) REFERENCES skills(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+</pre>
+
+  <div class="sub-title">4.5 职业推荐与不适合清单表</div>
+
+<pre>-- ===== 职业路径 =====
+CREATE TABLE career_paths (
+  id              CHAR(36)     PRIMARY KEY,
+  name            VARCHAR(50)  NOT NULL,           -- '软件工程师','产品经理',...
+  category        VARCHAR(30)  NULL,               -- 职业大类（技术/设计/管理/市场/...)
+  description     VARCHAR(500) NULL,
+  avg_salary      VARCHAR(30)  NULL,               -- 参考薪资（展示用）
+  growth_potential TINYINT     NULL,               -- 发展潜力 1-10
+  is_active       BOOLEAN      NOT NULL DEFAULT TRUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 职业-技能映射 =====
+CREATE TABLE career_skill_mapping (
+  id              CHAR(36)     PRIMARY KEY,
+  career_id       CHAR(36)     NOT NULL,
+  skill_id        CHAR(36)     NOT NULL,
+  weight          DECIMAL(3,2) NOT NULL DEFAULT 1.00,
+  is_core         BOOLEAN      NOT NULL DEFAULT FALSE,  -- 核心技能（权重翻倍）
+
+  UNIQUE INDEX idx_csm_unique (career_id, skill_id),
+  FOREIGN KEY (career_id) REFERENCES career_paths(id),
+  FOREIGN KEY (skill_id) REFERENCES skills(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+-- ===== 用户不适合清单 =====
+CREATE TABLE user_avoid_items (
+  id              CHAR(36)     PRIMARY KEY,
+  user_id         CHAR(36)     NOT NULL,
+  name            VARCHAR(50)  NOT NULL,           -- 技能名或职业名
+  reason          VARCHAR(500) NULL,
+  type            ENUM('skill','career') NOT NULL DEFAULT 'career',
+  created_at      TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  deleted_at      TIMESTAMP    NULL,               -- 软删除
+
+  INDEX idx_uai_user (user_id, created_at),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+</pre>
+
+  <div class="sub-title">4.6 核心查询设计</div>
+
+  <div class="info-box teal">
+    <h4>查询 1：获取用户最新评测的四象限分类</h4>
+    <p>这是报告页面最核心的查询——获取用户每个技能的擅长度和喜好度，按象限分组。</p>
+<pre style="margin-top:8px;background:#2C2C2A;border-radius:6px;padding:12px;">SELECT s.name, sr.proficiency, sr.enjoyment, sc.name AS category
+FROM user_skill_ratings sr
+JOIN skills s ON s.id = sr.skill_id
+JOIN skill_categories sc ON sc.id = s.category_id
+JOIN user_assessments a ON a.id = sr.assessment_id
+WHERE a.user_id = ? AND a.completed_at IS NOT NULL
+ORDER BY a.created_at DESC
+LIMIT 1;  -- 取最新一次完整评测
+</pre>
+  </div>
+
+  <div class="info-box teal">
+    <h4>查询 2：职业推荐匹配</h4>
+    <p>基于用户 core（prof≥6 & enjoy≥6）和 potential（prof<6 & enjoy≥6）技能匹配职业路径。</p>
+<pre style="margin-top:8px;background:#2C2C2A;border-radius:6px;padding:12px;">SELECT cp.name, cp.description,
+       SUM(CASE WHEN sr.proficiency >= 6 AND sr.enjoyment >= 6 THEN csm.weight * 2
+                WHEN sr.enjoyment >= 6 THEN csm.weight
+                ELSE 0 END) AS match_score
+FROM career_skill_mapping csm
+JOIN career_paths cp ON cp.id = csm.career_id
+JOIN user_skill_ratings sr ON sr.skill_id = csm.skill_id
+WHERE sr.assessment_id = ? AND cp.is_active = TRUE
+GROUP BY cp.id
+HAVING match_score > 0
+ORDER BY match_score DESC
+LIMIT 8;
+</pre>
+  </div>
+</div>
+
+<!-- ===== 5. API DESIGN ===== -->
+<div class="section" id="s5">
+  <div class="section-title"><span class="section-num">5</span> API 接口设计</div>
+
+  <div class="info-box purple">
+    <h4>统一响应格式</h4>
+<pre style="margin-top:8px;background:#2C2C2A;border-radius:6px;padding:12px;">{
+  "success": true,                    // 请求是否成功
+  "data": { ... },                    // 业务数据
+  "pagination": {                     // 分页信息（列表接口）
+    "page": 1, "pageSize": 20, "total": 156
+  },
+  "error": {                          // 仅失败时存在
+    "code": "VALIDATION_ERROR",       // 机器可读错误码
+    "message": "邮箱格式不正确"       // 人类可读消息
+  }
+}</pre>
+  </div>
+
+  <div class="info-box red">
+    <h4>HTTP 状态码约定</h4>
+    <table style="margin-top:8px;">
+      <tr><th>状态码</th><th>含义</th><th>触发场景</th></tr>
+      <tr><td>200</td><td>成功</td><td>GET/PUT 正常返回</td></tr>
+      <tr><td>201</td><td>创建成功</td><td>POST 注册、提交评测</td></tr>
+      <tr><td>400</td><td>参数错误</td><td>校验失败、必填缺失</td></tr>
+      <tr><td>401</td><td>未认证</td><td>Token 缺失/过期</td></tr>
+      <tr><td>403</td><td>无权限</td><td>越权访问他人数据</td></tr>
+      <tr><td>404</td><td>未找到</td><td>资源不存在</td></tr>
+      <tr><td>409</td><td>冲突</td><td>邮箱已注册</td></tr>
+      <tr><td>429</td><td>限流</td><td>请求过于频繁</td></tr>
+      <tr><td>500</td><td>服务端错误</td><td>未预期异常</td></tr>
+    </table>
+  </div>
+
+  <div class="sub-title">5.1 认证模块 — POST /api/auth/register</div>
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/auth/register</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>请求体</td><td>Content-Type: application/json</td></tr>
+        <tr><td></td><td><pre style="margin:0;font-size:12px;">{ "email": "user@example.com", "password": "Str0ngP@ss!", "nickname": "小明" }</pre></td></tr>
+        <tr><td>校验规则</td><td>email: 有效邮箱格式; password: 8-64位,含大小写+数字; nickname: 1-20位</td></tr>
+        <tr><td>成功响应 201</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{ "user": {"id":"uuid","email":"...","nickname":"小明","created_at":"..."}, "access_token":"eyJ...", "refresh_token":"dGhp..." } }</pre></td></tr>
+        <tr><td>失败响应 409</td><td><pre style="margin:0;font-size:12px;">{ "success":false, "error":{ "code":"EMAIL_EXISTS", "message":"该邮箱已注册" } }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/auth/login</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "email": "user@example.com", "password": "Str0ngP@ss!" }</pre></td></tr>
+        <tr><td>成功 200</td><td>返回 access_token + refresh_token + user</td></tr>
+        <tr><td>失败 401</td><td>INVALID_CREDENTIALS — 邮箱或密码错误</td></tr>
+        <tr><td>限流规则</td><td>同一 IP 每分钟最多 10 次登录尝试</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/auth/refresh</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "refresh_token": "dGhpcyBpcyBhIHJlZnJlc2ggdG9rZW4=" }</pre></td></tr>
+        <tr><td>说明</td><td>Access Token 5分钟过期，用此接口换新 Access Token。Refresh Token 7天过期，过期需要重新登录。</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/auth/logout</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>Header</td><td>Authorization: Bearer &lt;access_token&gt;</td></tr>
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "refresh_token": "..." }  // 撤销该 Refresh Token</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sub-title">5.2 用户模块</div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/users/me</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取当前用户信息</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{ "id":"uuid","email":"...","nickname":"小明","role":"user","created_at":"...","assessments_count":3 } }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method put">PUT</span>
+      <h4>/api/users/me</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "nickname": "小明2.0" }  // 目前仅支持修改昵称</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sub-title">5.3 技能体系模块（公开）</div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/skills/categories</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取所有技能分类列表</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":[ {"id":"uuid","name":"认知思维","sort_order":1}, ... ] }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/skills?category_id=&lt;uuid&gt;</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取技能列表（可按分类筛选）</td></tr>
+        <tr><td>Query</td><td>category_id — 可选，技能分类 ID</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":[ {"id":"uuid","category_id":"...","name":"逻辑分析","description":"..."}, ... ] }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/skills/statements?category_id=&lt;uuid&gt;</h4>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取行为描述语句（可按分类筛选）</td></tr>
+        <tr><td>Query</td><td>category_id — 可选，分类 ID</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":[ {"id":"uuid","category_id":"...","text":"我经常能发现不同事情之间的规律和联系","mapped_skills":[{"id":"...","name":"模式识别"}]}, ... ] }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sub-title">5.4 评测模块（核心）</div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/assessments</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>创建一次新的评测会话</td></tr>
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "mode": "quick" }  // "quick" 或 "mode2"（专家模式）</pre></td></tr>
+        <tr><td>成功 201</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{ "assessment_id":"uuid","mode":"quick","created_at":"..." } }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/assessments/:id/statements</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td><strong>分步提交</strong>：每完成一张卡片就调用一次，后端实时存储。支持断点续评。</td></tr>
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "statement_id":"uuid", "proficiency":4, "enjoyment":5 }</pre></td></tr>
+        <tr><td>成功 201</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{ "answered":32, "total":120 } }  // 回复进度</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/assessments/:id/ratings</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>专家模式：直接提交技能评分（1-10）。也可以用于覆盖行为卡片聚合的计算结果。</td></tr>
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "skill_id":"uuid", "proficiency":7, "enjoyment":8 }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/assessments/:id/complete</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>标记评测完成。如果是 quick 模式，后端自动触发「语句聚合 → 技能评分」计算，生成 user_skill_ratings。</td></tr>
+        <tr><td>请求体</td><td>无</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{ "assessment_id":"uuid", "completed_at":"...", "skill_count":35 } }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/assessments/:id</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取单次评测详情（含所有语句回答和技能评分）</td></tr>
+        <tr><td>成功 200</td><td>返回完整的 assessment + statement_answers + skill_ratings</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/assessments?page=1&page_size=10</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取当前用户的所有评测历史（按时间倒序）</td></tr>
+        <tr><td>Query</td><td>page, page_size — 分页</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sub-title">5.5 报告模块</div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/reports/:assessment_id/quadrant</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>返回四象限分类数据 + 统计摘要</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":{
+  "summary": { "core":8, "survival":5, "potential":12, "avoid":10 },
+  "skills": [
+    { "name":"逻辑分析","category":"认知思维","proficiency":8,"enjoyment":9,"quadrant":"core" },
+    ...
+  ]
+}}</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/reports/:assessment_id/recommendations</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>返回职业推荐列表（最多 8 个），每个带有匹配度和推荐理由</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":[
+  { "career":"软件工程师","match_score":85,"match_skills":["编程开发","逻辑分析","系统思维"],
+    "description":"基于你擅长的编程开发、逻辑分析等技能推荐" },
+  ...
+]}</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/reports/:assessment_id/radar</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>返回雷达图所需数据（5个分类维度的擅长度和喜好度均值）</td></tr>
+        <tr><td>成功 200</td><td><pre style="margin:0;font-size:12px;">{ "success":true, "data":[
+  { "category":"认知思维","avg_proficiency":7.2,"avg_enjoyment":8.1 },
+  ...
+]}</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sub-title">5.6 不适合清单模块</div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method get">GET</span>
+      <h4>/api/avoid-items</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>获取用户的不适合清单列表</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method post">POST</span>
+      <h4>/api/avoid-items</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>请求体</td><td><pre style="margin:0;font-size:12px;">{ "name":"纯粹的数据分析", "reason":"不喜欢整天对着数字", "type":"career" }</pre></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-header">
+      <span class="method delete">DELETE</span>
+      <h4>/api/avoid-items/:id</h4>
+      <span class="badge badge-p0">需认证</span>
+    </div>
+    <div class="api-body">
+      <table class="api-table">
+        <tr><td>说明</td><td>删除不适合清单中的一项（软删除，deleted_at 标记）</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 6. RECOMMENDATION ENGINE ===== -->
+<div class="section" id="s6">
+  <div class="section-title"><span class="section-num">6</span> 职业推荐引擎设计</div>
+
+  <div class="info-box purple">
+    <h4>V1 版本：规则匹配（当前交付）</h4>
+    <p>基于技能-职业映射表的多因子加权匹配算法，运行在后端 service 层。</p>
+  </div>
+
+  <div class="sub-title">6.1 匹配算法（伪代码）</div>
+
+<pre>/**
+ * 职业推荐匹配算法
+ * @param skillRatings 用户技能评分列表 [{skillId, proficiency, enjoyment}]
+ * @returns 排序后的职业推荐列表 [{career, matchScore, matchSkills}]
+ */
+function matchCareers(skillRatings) {
+
+  // 1. 将技能按象限分类
+  const core = skillRatings.filter(s => s.prof >= 6 && s.enjoy >= 6);    // 核心竞争力
+  const potential = skillRatings.filter(s => s.prof < 6 && s.enjoy >= 6); // 潜力发展
+
+  // 2. 遍历所有职业路径，计算匹配分数
+  const results = careerPaths.map(career => {
+    let score = 0;
+    const matchedSkills = [];
+
+    for (const mapping of career.skillMappings) {
+      // 查找用户在该技能上的评分
+      const rating = skillRatings.find(s => s.skillId === mapping.skillId);
+      if (!rating) continue;
+
+      const { proficiency, enjoyment } = rating;
+
+      // 加分规则
+      if (proficiency >= 6 && enjoyment >= 6) {
+        // 核心技能：基础权重 × 2（如果标记为 is_core 则 × 4）
+        score += mapping.weight * 2 * (mapping.isCore ? 2 : 1);
+        matchedSkills.push({ skillName: rating.skillName, type: 'core' });
+      } else if (enjoyment >= 6) {
+        // 喜欢但不擅长：基础权重 × 1
+        score += mapping.weight;
+        matchedSkills.push({ skillName: rating.skillName, type: 'potential' });
+      }
+    }
+
+    // 3. 偏好加成（喜欢但不会的领域，说明用户有热情，值得探索）
+    const potentialBonus = potential.filter(
+      p => career.skillMappings.some(m => m.skillId === p.skillId)
+    ).length * 0.5;
+    score += potentialBonus;
+
+    // 4. 规范化到 0-100
+    const normalizedScore = Math.min(100, Math.round(score * 10));
+
+    return { career, matchScore: normalizedScore, matchedSkills };
+  });
+
+  // 5. 过滤零分结果，按分数降序排列，取 Top 8
+  return results
+    .filter(r => r.matchScore > 0)
+    .sort((a, b) => b.matchScore - a.matchScore)
+    .slice(0, 8);
+}
+</pre>
+
+  <div class="sub-title">6.2 种子数据示例</div>
+  <table>
+    <tr><th>职业</th><th>核心技能</th><th>辅助技能</th></tr>
+    <tr><td>软件工程师</td><td>编程开发 (core)、逻辑分析</td><td>系统思维、快速学习</td></tr>
+    <tr><td>产品经理</td><td>产品设计 (core)、沟通表达</td><td>系统思维、项目管理、数据分析</td></tr>
+    <tr><td>UI/UX 设计师</td><td>UI/UX设计 (core)、视觉设计</td><td>产品设计、共情能力</td></tr>
+    <tr><td>数据分析师</td><td>数据分析 (core)、逻辑分析</td><td>数学推理、模式识别</td></tr>
+    <tr><td>项目经理</td><td>项目管理 (core)、沟通表达</td><td>时间管理、跨部门协调</td></tr>
+    <tr><td>内容策略师</td><td>内容创作 (core)、创意写作</td><td>品牌传播、活动策划</td></tr>
+    <tr><td>管理咨询顾问</td><td>系统思维 (core)、战略规划</td><td>批判思维、沟通表达</td></tr>
+    <tr><td>销售经理</td><td>沟通表达 (core)、谈判说服</td><td>客户服务、销售推广</td></tr>
+  </table>
+
+  <div class="info-box amber">
+    <h4>V2 版本：AI 个性化推荐（规划中）</h4>
+    <ul>
+      <li>引入 LLM（如 GPT-4o-mini）根据用户的技能画像、职业偏好、不适合清单，生成个性化职业分析报告</li>
+      <li>结合市场规模数据（薪资、岗位数量、增长趋势）做加权排序</li>
+      <li>支持「我想做 X 职业，但差哪些技能？」的差距分析</li>
+      <li>后端新增 /api/reports/:id/ai-analysis 端点，异步生成后缓存到 Redis</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== 7. AUTH ===== -->
+<div class="section" id="s7">
+  <div class="section-title"><span class="section-num">7</span> 认证与安全设计</div>
+
+  <table>
+    <tr><th style="width:180px">安全措施</th><th>实现</th></tr>
+    <tr><td><strong>密码存储</strong></td><td>bcrypt, cost=12, 哈希值存入 password_hash</td></tr>
+    <tr><td><strong>JWT 签名</strong></td><td>HS256, Access Token 5分钟, Refresh Token 7天</td></tr>
+    <tr><td><strong>Refresh Token</strong></td><td>SHA-256 哈希后存库，原值仅返回一次。用户退出时 revoked_at 标记失效</td></tr>
+    <tr><td><strong>HTTPS</strong></td><td>Nginx SSL 终结，Let's Encrypt 免费证书，自动续期</td></tr>
+    <tr><td><strong>请求限流</strong></td><td>express-rate-limit + Redis 存储：全局 100 req/15min，登录接口 10 req/min</td></tr>
+    <tr><td><strong>CORS</strong></td><td>仅允许前端域名（Access-Control-Allow-Origin）</td></tr>
+    <tr><td><strong>输入校验</strong></td><td>所有请求体通过 Zod schema 校验，拒绝不符合格式的数据</td></tr>
+    <tr><td><strong>SQL 注入</strong></td><td>Knex.js 参数化查询，杜绝拼接 SQL</td></tr>
+    <tr><td><strong>XSS</strong></td><td>后端响应的 nickname 等字段做 HTML 实体转义；前端 Vue 默认转义</td></tr>
+    <tr><td><strong>数据隔离</strong></td><td>所有查询带 user_id 过滤，防止水平越权</td></tr>
+  </table>
+</div>
+
+<!-- ===== 8. DEPLOYMENT ===== -->
+<div class="section" id="s8">
+  <div class="section-title"><span class="section-num">8</span> 部署方案</div>
+
+  <div class="info-box purple">
+    <h4>推荐：Railway + PlanetScale (MVP 阶段近乎免费)</h4>
+    <p>这是目前对个人开发者最友好的组合——免费额度够你用很久。</p>
+  </div>
+
+  <div class="sub-title">8.1 免费/低成本方案对比</div>
+  <table>
+    <tr><th>方案</th><th>前端托管</th><th>后端</th><th>数据库</th><th>月费估算</th><th>推荐度</th></tr>
+    <tr>
+      <td><strong>方案 A<br/>（推荐）</strong></td>
+      <td>Netlify / Vercel<br/>（免费 100GB/月）</td>
+      <td>Railway<br/>（免费 $5 额度/月）</td>
+      <td>PlanetScale<br/>（免费 5GB 存储）</td>
+      <td><strong>$0</strong><br/>（MVP 阶段）</td>
+      <td>&#11088;&#11088;&#11088;&#11088;&#11088;</td>
+    </tr>
+    <tr>
+      <td>方案 B</td>
+      <td>Netlify</td>
+      <td>Render<br/>（免费 750h/月）</td>
+      <td>Railway MySQL<br/>或 Aiven MySQL</td>
+      <td><strong>$0</strong></td>
+      <td>&#11088;&#11088;&#11088;</td>
+    </tr>
+    <tr>
+      <td>方案 C</td>
+      <td colspan="2">阿里云 / 腾讯云 轻量应用服务器<br/>（1核2G 约 40元/月）</td>
+      <td>MySQL 自建</td>
+      <td><strong>~¥40/月</strong></td>
+      <td>&#11088;&#11088;&#11088;&#11088;</td>
+    </tr>
+  </table>
+
+  <div class="info-box teal">
+    <h4>方案 A 详解（推荐）</h4>
+    <table>
+      <tr><td style="width:120px">前端</td><td>Vite build → dist/ 推送到 Netlify。自定义域名 + 自动 SSL。</td></tr>
+      <tr><td>后端</td><td>Express 部署到 Railway。从 GitHub 仓库自动部署，每次 push 自动构建。</td></tr>
+      <tr><td>数据库</td><td>PlanetScale 兼容 MySQL 协议（Serverless Driver 或标准 MySQL 连接）。免费 5GB 存储 + 10 亿行读取 + 1000 万行写入/月。</td></tr>
+      <tr><td>Redis</td><td>Railway 内建 Redis 服务或 Upstash 免费层（10,000 命令/天）。</td></tr>
+      <tr><td>自定义域名</td><td>在阿里云/腾讯云/Namecheap 购买域名，DNS 指向 Netlify（前端）和 Railway（API 子域名）。域名费用约 ¥50/年。</td></tr>
+      <tr><td>总费用</td><td><strong>域名 ¥50/年 + 服务 $0/月</strong>（用户量低于 1000 时完全免费）</td></tr>
+    </table>
+  </div>
+
+  <div class="sub-title">8.2 CI/CD 流水线</div>
+  <div class="arch-diagram">
+    <div style="font-size:12px;text-align:left;line-height:2;">
+    <strong>GitHub Push</strong> → <strong>GitHub Actions</strong> 自动执行：<br/>
+    &nbsp;&nbsp;1. Lint (ESLint + Prettier)<br/>
+    &nbsp;&nbsp;2. TypeScript 编译检查<br/>
+    &nbsp;&nbsp;3. 单元测试 (Vitest)<br/>
+    &nbsp;&nbsp;4. 构建：前端 Vite build、后端 tsc 编译<br/>
+    &nbsp;&nbsp;5. 部署：Netlify CLI 推送前端、Railway CLI 推送后端<br/>
+    <br/>
+    数据库迁移通过 Knex migrate:latest 手动执行（或 CI 中配置安全执行）
+    </div>
+  </div>
+</div>
+
+<!-- ===== 9. PERFORMANCE ===== -->
+<div class="section" id="s9">
+  <div class="section-title"><span class="section-num">9</span> 性能优化与监控</div>
+
+  <div class="sub-title">9.1 缓存策略</div>
+  <table>
+    <tr><th>数据</th><th>缓存位置</th><th>TTL</th><th>失效策略</th></tr>
+    <tr><td>技能分类 & 技能列表</td><td>Redis</td><td>24 小时</td><td>管理端更新时主动清除</td></tr>
+    <tr><td>行为描述语句</td><td>Redis</td><td>24 小时</td><td>管理端更新时主动清除</td></tr>
+    <tr><td>评测报告（四象限 + 推荐）</td><td>Redis</td><td>评测完成后缓存直到底层数据变更</td><td>新评测提交时清除旧缓存</td></tr>
+    <tr><td>前端静态资源</td><td>CDN (Netlify)</td><td>1 年（带 hash）</td><td>文件 hash 变化自动刷新</td></tr>
+    <tr><td>API 响应（GET）</td><td>浏览器 Cache-Control</td><td>1 分钟（动态数据）</td><td>Stale-while-revalidate</td></tr>
+  </table>
+
+  <div class="sub-title">9.2 数据库索引策略</div>
+  <div class="info-box teal">
+    <h4>关键索引回顾</h4>
+    <ul>
+      <li><code>idx_usr_quadrant (assessment_id, proficiency, enjoyment)</code> — 四象限查询的核心索引，覆盖 WHERE 和 ORDER BY</li>
+      <li><code>idx_ua_user (user_id, created_at)</code> — 用户评测历史翻页查询</li>
+      <li><code>idx_usa_unique (assessment_id, statement_id)</code> — UPSERT 语句回答的唯一约束 + 索引</li>
+      <li>所有外键字段均建索引</li>
+    </ul>
+  </div>
+
+  <div class="sub-title">9.3 监控</div>
+  <table>
+    <tr><th style="width:140px">监控项</th><th>工具</th><th>告警条件</th></tr>
+    <tr><td>API 响应时间</td><td>Pino + 日志分析</td><td>P95 > 500ms 持续 5 分钟</td></tr>
+    <tr><td>错误率</td><td>Sentry（免费层）</td><td>5xx 错误率 > 1%</td></tr>
+    <tr><td>数据库慢查询</td><td>MySQL Slow Query Log</td><td>查询时间 > 200ms</td></tr>
+    <tr><td>服务存活</td><td>UptimeRobot（免费）</td><td>HTTP 200 检查失败</td></tr>
+  </table>
+</div>
+
+<!-- ===== 10. ROADMAP ===== -->
+<div class="section" id="s10">
+  <div class="section-title"><span class="section-num">10</span> 技术演进路线图</div>
+
+  <table>
+    <tr><th style="width:80px">版本</th><th style="width:80px">时间</th><th>交付内容</th><th>数据量预期</th></tr>
+    <tr>
+      <td><span class="badge badge-p0">V1.0</span></td>
+      <td>MVP</td>
+      <td>
+        Vue 3 SPA + Express API + MySQL<br/>
+        注册登录、行为卡片评测、四象限报告、职业推荐<br/>
+        Plan 部署方案 A（Netlify + Railway + PlanetScale）
+      </td>
+      <td>&lt; 1,000 用户</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-p1">V1.5</span></td>
+      <td>+2 月</td>
+      <td>
+        微信扫码登录 · 评测结果分享卡片 · 历史评测对比<br/>
+        Admin 管理后台（技能题库管理、职业路径管理）
+      </td>
+      <td>&lt; 5,000 用户</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-p2">V2.0</span></td>
+      <td>+4 月</td>
+      <td>
+        AI 个性化推荐引擎（GPT-4o-mini）<br/>
+        身心健康、心智认知、社交关系等扩展模块<br/>
+        社区功能（用户分享成长故事）
+      </td>
+      <td>&lt; 50,000 用户</td>
+    </tr>
+    <tr>
+      <td><span class="badge badge-p2">V3.0</span></td>
+      <td>+8 月</td>
+      <td>
+        数据库读写分离（PlanetScale 分支）<br/>
+        评测结果多版本对比 · 团队评测模式<br/>
+        引入 Message Queue 处理异步任务
+      </td>
+      <td>100,000+ 用户</td>
+    </tr>
+  </table>
+</div>
+
+<p style="text-align:center;margin:48px 0 20px;color:var(--text-s);font-size:12px;">
+  GrowthPath 技术架构设计文档 v1.0 · 2026-07-02 · Backend Architect
+</p>
+
+</div>
+</body>
+</html>

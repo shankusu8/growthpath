@@ -1,0 +1,450 @@
+[
+  {
+    "id": "41bf9c3b-0ae0-4279-a539-3a04b041d999",
+    "career_id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "skill_id": "d9e843db-d860-47a7-aa4e-4ab356c6852e",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "e9d8d491-d295-4fd0-8809-3ae0ca41db4c",
+    "career_id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "skill_id": "6cbc1a41-cf22-42fd-9abb-542522470014",
+    "weight": 0.8,
+    "is_core": true
+  },
+  {
+    "id": "aeea2c2c-eb47-4fdb-8660-d6ba84a0031e",
+    "career_id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "skill_id": "5322f450-9978-41f0-9815-fc63130f4474",
+    "weight": 0.8,
+    "is_core": false
+  },
+  {
+    "id": "fdb65ce8-1d1e-4c69-bc85-35e2f5151cc4",
+    "career_id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "skill_id": "5483b55f-195d-4383-9bb1-860f231a58bb",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "7e1bd96d-741b-4056-b86c-3e18b316d9a3",
+    "career_id": "d0f705ba-0fe9-405d-a353-ecdca17c165b",
+    "skill_id": "f283f800-ad77-410d-9dcf-b7fad80c1cec",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "00b573e6-611b-4ebd-a346-ef2d87c3d407",
+    "career_id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "skill_id": "2b51cfd2-5f65-40db-b9eb-2afaf40b83cd",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "2428949e-5d7e-44ad-af88-97df49583255",
+    "career_id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "b6e84020-378d-40f5-9369-18ee9a213a80",
+    "career_id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "skill_id": "949e1182-8d01-43cb-8491-e6eef7799cae",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "3b498798-0aec-442c-a92e-3d02b5268cc3",
+    "career_id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "skill_id": "a79e8bfb-3066-4644-96bc-12109bef7971",
+    "weight": 0.8,
+    "is_core": false
+  },
+  {
+    "id": "b0257c8e-1bdd-4305-9673-dc2b842c82ce",
+    "career_id": "8518b985-5320-4ff2-9d8b-fbac1e177ff6",
+    "skill_id": "26bec301-63f7-49f0-b75d-e9d6ed645504",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "225a9bdc-3e67-4be3-bac0-0bc953615288",
+    "career_id": "81635f94-5c1c-4895-9f93-46adde2abf3c",
+    "skill_id": "26bec301-63f7-49f0-b75d-e9d6ed645504",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "6e06b878-2eb3-4069-b0fe-106762f2cfd7",
+    "career_id": "81635f94-5c1c-4895-9f93-46adde2abf3c",
+    "skill_id": "3652a365-06f0-4d6a-8a10-7994f4f0fa6a",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "7909450f-0dd8-4d25-84db-382a67707e6d",
+    "career_id": "81635f94-5c1c-4895-9f93-46adde2abf3c",
+    "skill_id": "2b51cfd2-5f65-40db-b9eb-2afaf40b83cd",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "626cd8f7-8c6c-4538-9f88-ac974ff372bf",
+    "career_id": "81635f94-5c1c-4895-9f93-46adde2abf3c",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "fb6be4bd-308c-4130-a153-ee07ea6567a8",
+    "career_id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "skill_id": "949e1182-8d01-43cb-8491-e6eef7799cae",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "8c408cf7-d296-4cad-8555-db6a35ec3a32",
+    "career_id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "skill_id": "02ba31fb-8e6e-4817-901c-86ce6d52f554",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "183395e8-7ad8-4687-8917-96e5cd835f3e",
+    "career_id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "skill_id": "5322f450-9978-41f0-9815-fc63130f4474",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "8cca891f-2847-45b7-99f6-2e7a376cfcfa",
+    "career_id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "skill_id": "e3beb419-3630-40d3-a69f-fdf4c1ca3a65",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "9f2cc85d-ef17-4f61-9aa4-2b983d84d604",
+    "career_id": "8a282670-5fb5-4fd0-8ed2-e50e91150940",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "2d7ace46-3b6c-4dbc-bf30-c0fda6d38b1e",
+    "career_id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "skill_id": "a4deb4e7-77ab-4456-8194-f004c139bd9a",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "e295fe9d-f5a2-4213-8056-5131a03bca59",
+    "career_id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.8,
+    "is_core": true
+  },
+  {
+    "id": "d9db2dcb-089b-497b-976a-cb415cd824e2",
+    "career_id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "skill_id": "dfa60c0e-8e02-4bed-89b6-827f37ace262",
+    "weight": 0.8,
+    "is_core": false
+  },
+  {
+    "id": "d5f8b1a7-d4f8-4d40-874d-116fc7d5ed99",
+    "career_id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "skill_id": "3b2ebb05-f436-4f90-a345-e4d08982d08a",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "6a23db0a-923a-46a8-836e-b040674bfc27",
+    "career_id": "9393d6a1-648a-4fd1-8220-5ee81010979d",
+    "skill_id": "a79e8bfb-3066-4644-96bc-12109bef7971",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "ac2e489c-6649-4e71-99d1-f68062e0af76",
+    "career_id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "skill_id": "60321025-ef0b-476c-9350-b210abe49dbb",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "fd030905-b37a-4631-8fbb-7e6736644335",
+    "career_id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "skill_id": "b149f48e-dad5-4fb1-b6d3-de8adf918489",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "ad5241e8-efa8-4472-a4bb-606c70a12f12",
+    "career_id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "skill_id": "4adf9c15-a820-44f4-af91-f93b5500562f",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "769b478b-3db3-47aa-9707-20455d01567a",
+    "career_id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "skill_id": "52a6632a-ab81-43d6-a2ff-c42394733c75",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "b7d83f4f-d034-44a9-aeb8-2f5e3843509f",
+    "career_id": "d28ea71d-2ac9-4fe6-ae09-4b4c363b4044",
+    "skill_id": "5425bf65-9899-49a6-a0d5-0fb8cc72d560",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "6462c28b-8acf-48f1-af44-4dcab922a6e4",
+    "career_id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "skill_id": "192c9424-311a-47bc-8321-75822c18f046",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "586d867f-0c4f-465a-9ddc-c314f5af67f5",
+    "career_id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "skill_id": "a5243ff0-d78c-483f-9817-60fca20eec56",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "44a1bedd-193d-49d2-bb40-2982e3dbb01d",
+    "career_id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "skill_id": "39e4c30f-93f4-4714-a518-22891ffc4678",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "fce90ec0-2606-42c2-b33b-861f5eafb1f4",
+    "career_id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "0ef5a521-ab27-4143-a2ef-a32d27ce7aca",
+    "career_id": "38fa7e5a-0a53-4105-b1fa-f5a2bf90910c",
+    "skill_id": "406dddc6-3041-4826-826e-b1b2feb396fb",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "a26fa903-bd35-40bd-be88-cc5b2c7f923d",
+    "career_id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "skill_id": "538d5314-9c65-405a-9c52-3d306c19a8bf",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "9c81e3e6-5558-4d35-8117-70d6a897c112",
+    "career_id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "caa7dda1-a6aa-4d40-9def-72949fd13aa3",
+    "career_id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "skill_id": "045ca28a-c206-417a-b2dd-f292c4b3572d",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "a27342da-249d-48eb-bc9c-eb01fc7d1e97",
+    "career_id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "skill_id": "60321025-ef0b-476c-9350-b210abe49dbb",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "169696f7-57c1-47f0-baef-ca67f179289f",
+    "career_id": "35a1c26b-4e09-4bbc-8d6e-45ed1f27f1fd",
+    "skill_id": "e3beb419-3630-40d3-a69f-fdf4c1ca3a65",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "31da01e7-3ba2-458d-9045-40ca9372c605",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "ac4d8680-3120-428d-9db6-bc38754c52f9",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "7ccd5b60-8820-4674-93bc-aab78c73733d",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "c4854290-2c07-4371-ac31-616b484b233a",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "72f95ccf-2712-4d2c-81f6-2c9e326f35cd",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "406dddc6-3041-4826-826e-b1b2feb396fb",
+    "weight": 0.8,
+    "is_core": false
+  },
+  {
+    "id": "1243c271-8838-43b9-b3c2-693669b64563",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "949e1182-8d01-43cb-8491-e6eef7799cae",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "dc34737a-6e8e-4d0f-96fd-3ceb90fe5876",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "a79e8bfb-3066-4644-96bc-12109bef7971",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "0fee68c3-66ea-4273-9da8-d61767fbe4b5",
+    "career_id": "9d102126-7806-4734-bd71-86d6f9295ae2",
+    "skill_id": "3b2ebb05-f436-4f90-a345-e4d08982d08a",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "1549963c-0660-464c-b772-0b5990059ed0",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "52a6632a-ab81-43d6-a2ff-c42394733c75",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "7aa6c88d-7ba7-412b-9644-6f6ad1346c56",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "60321025-ef0b-476c-9350-b210abe49dbb",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "8453565f-37a1-4708-bdac-c5b9176d0116",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "b149f48e-dad5-4fb1-b6d3-de8adf918489",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "921f8da3-330d-4cae-a3b9-5ab50f6ed94c",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "949e1182-8d01-43cb-8491-e6eef7799cae",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "fea8510f-00da-4202-ac5f-42fadb57ee4d",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "192c9424-311a-47bc-8321-75822c18f046",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "c20cde57-8d1f-4788-9cab-c021aa86bf02",
+    "career_id": "5bba7a59-00ae-487d-8c3d-21b26c95ad98",
+    "skill_id": "8aef1b61-63cb-454d-8aed-70d536a62929",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "db58a36e-8c38-44a4-8671-60a7145d94a2",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "dfa60c0e-8e02-4bed-89b6-827f37ace262",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "4e9ab671-9243-45c9-ab7d-892e5f2fbb5e",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "192c9424-311a-47bc-8321-75822c18f046",
+    "weight": 0.8,
+    "is_core": true
+  },
+  {
+    "id": "99fbbce0-c0ce-451f-bbbe-f07ee02004b8",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "5483b55f-195d-4383-9bb1-860f231a58bb",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "cd072571-deed-4ddd-af78-c3bf3d3eccb5",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "70af77e5-d7fb-464a-8a93-32b51ed76ac3",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "50e626af-62a3-40e6-aeec-05e93d7fdfb9",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "5cc2cc9d-cd8d-4ee5-971d-55f85c90a2ab",
+    "career_id": "c08f542a-69f9-4e35-a9ec-bd0e4ee50f7c",
+    "skill_id": "52a6632a-ab81-43d6-a2ff-c42394733c75",
+    "weight": 0.5,
+    "is_core": false
+  },
+  {
+    "id": "ef9be7c1-3bbb-4f26-bc3a-b6e470303664",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "c4854290-2c07-4371-ac31-616b484b233a",
+    "weight": 1,
+    "is_core": true
+  },
+  {
+    "id": "c2c1829d-306a-4903-8516-e4e2f7753db2",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "406dddc6-3041-4826-826e-b1b2feb396fb",
+    "weight": 0.9,
+    "is_core": true
+  },
+  {
+    "id": "7cf20770-630e-478f-895f-96a17f28ae7d",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "192c9424-311a-47bc-8321-75822c18f046",
+    "weight": 0.8,
+    "is_core": false
+  },
+  {
+    "id": "16c6cf4d-dfa6-4d01-945a-849e3ccd6e82",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "3b2ebb05-f436-4f90-a345-e4d08982d08a",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "c2eb5be1-00e5-4fa2-98db-b1e3671070ec",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "2b51cfd2-5f65-40db-b9eb-2afaf40b83cd",
+    "weight": 0.7,
+    "is_core": false
+  },
+  {
+    "id": "acc40d35-660c-42be-9089-0046bcac7abc",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "50e626af-62a3-40e6-aeec-05e93d7fdfb9",
+    "weight": 0.6,
+    "is_core": false
+  },
+  {
+    "id": "58c91759-65c3-43d8-8ab4-bcea4de576fd",
+    "career_id": "27d88d11-5e74-469f-a267-1cfc2b3fa2c2",
+    "skill_id": "53d762e7-2a81-4622-9b3a-3b7de80374a8",
+    "weight": 0.5,
+    "is_core": false
+  }
+]

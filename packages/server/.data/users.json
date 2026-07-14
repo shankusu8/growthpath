@@ -1,0 +1,20 @@
+[
+  {
+    "id": "00995176-07cf-4845-aeb0-d9abe851f1dd",
+    "email": "test2@growthpath.dev",
+    "password_hash": "40b5c29c54bdba4f6a5dd76f2806f2c4$a934f89dcd489e392c6c96ad395950413d4cbc8f2d32cf5d770e1e649b5a33fec65ed1692ad56a47f8412b82d22a5366eb30dce766b6d3b85cf87110d5bfcb10",
+    "nickname": "�����û�2"
+  },
+  {
+    "id": "dee3c695-5365-4985-99d9-c487a7781370",
+    "email": "e2e@growthpath.dev",
+    "password_hash": "4dfb487b27b2fb8e8b05ed0976b9c40f$908f4f3fe8a76d8690b84f3bbf91c5c68a402431521b651a37f76ef371006cdbc4e84361267bc974ee128a04cd4e26b27a8fed1f0c2d78bd1a78967e6c338317",
+    "nickname": "E2ETest"
+  },
+  {
+    "id": "d89331af-ed00-440d-b1ac-fa33e5e615cd",
+    "email": "e2e_1783062424565@test.com",
+    "password_hash": "6afe2d901dcb54f289266ef0757ff1e2$14364c621eab1be26eb58f605d946b49252954ecc698570ab320489e4ba02c0c38d08c99eb589e6d7a19b4f35ad38a0c8bad934d2f0a4d2df47c092688597344",
+    "nickname": "E2E Tester"
+  }
+]

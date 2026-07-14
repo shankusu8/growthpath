@@ -1,0 +1,322 @@
+[
+  {
+    "id": "5322f450-9978-41f0-9815-fc63130f4474",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "逻辑分析",
+    "description": null,
+    "sort_order": 1,
+    "is_active": true
+  },
+  {
+    "id": "b149f48e-dad5-4fb1-b6d3-de8adf918489",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "创意写作",
+    "description": null,
+    "sort_order": 2,
+    "is_active": true
+  },
+  {
+    "id": "6cbc1a41-cf22-42fd-9abb-542522470014",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "系统思维",
+    "description": null,
+    "sort_order": 3,
+    "is_active": true
+  },
+  {
+    "id": "c6109f3a-5e9d-4b57-a9ae-8c471de55dfd",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "批判思维",
+    "description": null,
+    "sort_order": 4,
+    "is_active": true
+  },
+  {
+    "id": "49fb4882-ce1f-42d9-9f2e-41d6dda9c650",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "抽象归纳",
+    "description": null,
+    "sort_order": 5,
+    "is_active": true
+  },
+  {
+    "id": "5483b55f-195d-4383-9bb1-860f231a58bb",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "快速学习",
+    "description": null,
+    "sort_order": 6,
+    "is_active": true
+  },
+  {
+    "id": "02ba31fb-8e6e-4817-901c-86ce6d52f554",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "数学推理",
+    "description": null,
+    "sort_order": 7,
+    "is_active": true
+  },
+  {
+    "id": "e3beb419-3630-40d3-a69f-fdf4c1ca3a65",
+    "category_id": "7aa8c80b-032c-4151-bbb9-b3934cebbdc1",
+    "name": "模式识别",
+    "description": null,
+    "sort_order": 8,
+    "is_active": true
+  },
+  {
+    "id": "d9e843db-d860-47a7-aa4e-4ab356c6852e",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "编程开发",
+    "description": null,
+    "sort_order": 9,
+    "is_active": true
+  },
+  {
+    "id": "949e1182-8d01-43cb-8491-e6eef7799cae",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "数据分析",
+    "description": null,
+    "sort_order": 10,
+    "is_active": true
+  },
+  {
+    "id": "2b51cfd2-5f65-40db-b9eb-2afaf40b83cd",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "产品设计",
+    "description": null,
+    "sort_order": 11,
+    "is_active": true
+  },
+  {
+    "id": "a4deb4e7-77ab-4456-8194-f004c139bd9a",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "项目管理",
+    "description": null,
+    "sort_order": 12,
+    "is_active": true
+  },
+  {
+    "id": "ac4d8680-3120-428d-9db6-bc38754c52f9",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "运营管理",
+    "description": null,
+    "sort_order": 13,
+    "is_active": true
+  },
+  {
+    "id": "26bec301-63f7-49f0-b75d-e9d6ed645504",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "UI/UX设计",
+    "description": null,
+    "sort_order": 14,
+    "is_active": true
+  },
+  {
+    "id": "45e0af7b-c6a9-457e-82a4-2379ba1a690b",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "自动化工具",
+    "description": null,
+    "sort_order": 15,
+    "is_active": true
+  },
+  {
+    "id": "f283f800-ad77-410d-9dcf-b7fad80c1cec",
+    "category_id": "b8e08ff2-544f-40ad-a28f-fc575816fa3b",
+    "name": "技术写作",
+    "description": null,
+    "sort_order": 16,
+    "is_active": true
+  },
+  {
+    "id": "68ea4d77-aae4-4991-95a7-aac290a5d6c4",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "沟通表达",
+    "description": null,
+    "sort_order": 17,
+    "is_active": true
+  },
+  {
+    "id": "14329524-2122-4938-b6cf-61fbad52e500",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "团队协作",
+    "description": null,
+    "sort_order": 18,
+    "is_active": true
+  },
+  {
+    "id": "406dddc6-3041-4826-826e-b1b2feb396fb",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "领导管理",
+    "description": null,
+    "sort_order": 19,
+    "is_active": true
+  },
+  {
+    "id": "538d5314-9c65-405a-9c52-3d306c19a8bf",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "教学辅导",
+    "description": null,
+    "sort_order": 20,
+    "is_active": true
+  },
+  {
+    "id": "a5243ff0-d78c-483f-9817-60fca20eec56",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "谈判说服",
+    "description": null,
+    "sort_order": 21,
+    "is_active": true
+  },
+  {
+    "id": "39e4c30f-93f4-4714-a518-22891ffc4678",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "客户服务",
+    "description": null,
+    "sort_order": 22,
+    "is_active": true
+  },
+  {
+    "id": "a79e8bfb-3066-4644-96bc-12109bef7971",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "跨部门协调",
+    "description": null,
+    "sort_order": 23,
+    "is_active": true
+  },
+  {
+    "id": "045ca28a-c206-417a-b2dd-f292c4b3572d",
+    "category_id": "bcb93c98-16c2-452f-8aed-831a8578db98",
+    "name": "公开演讲",
+    "description": null,
+    "sort_order": 24,
+    "is_active": true
+  },
+  {
+    "id": "3652a365-06f0-4d6a-8a10-7994f4f0fa6a",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "视觉设计",
+    "description": null,
+    "sort_order": 25,
+    "is_active": true
+  },
+  {
+    "id": "60321025-ef0b-476c-9350-b210abe49dbb",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "内容创作",
+    "description": null,
+    "sort_order": 26,
+    "is_active": true
+  },
+  {
+    "id": "4adf9c15-a820-44f4-af91-f93b5500562f",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "视频制作",
+    "description": null,
+    "sort_order": 27,
+    "is_active": true
+  },
+  {
+    "id": "e02592d8-4869-4d2a-afb4-8bb402a4f727",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "音乐鉴赏",
+    "description": null,
+    "sort_order": 28,
+    "is_active": true
+  },
+  {
+    "id": "862ba6aa-0be2-473c-a688-9d5fe60072af",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "摄影摄像",
+    "description": null,
+    "sort_order": 29,
+    "is_active": true
+  },
+  {
+    "id": "5425bf65-9899-49a6-a0d5-0fb8cc72d560",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "故事叙述",
+    "description": null,
+    "sort_order": 30,
+    "is_active": true
+  },
+  {
+    "id": "8aef1b61-63cb-454d-8aed-70d536a62929",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "活动策划",
+    "description": null,
+    "sort_order": 31,
+    "is_active": true
+  },
+  {
+    "id": "52a6632a-ab81-43d6-a2ff-c42394733c75",
+    "category_id": "f9992b16-07b3-41a0-8fac-87f142236bac",
+    "name": "品牌传播",
+    "description": null,
+    "sort_order": 32,
+    "is_active": true
+  },
+  {
+    "id": "dfa60c0e-8e02-4bed-89b6-827f37ace262",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "时间管理",
+    "description": null,
+    "sort_order": 33,
+    "is_active": true
+  },
+  {
+    "id": "25cb507d-c735-4242-8c3f-28dd48ad6afd",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "精细化执行",
+    "description": null,
+    "sort_order": 34,
+    "is_active": true
+  },
+  {
+    "id": "3b2ebb05-f436-4f90-a345-e4d08982d08a",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "危机应对",
+    "description": null,
+    "sort_order": 35,
+    "is_active": true
+  },
+  {
+    "id": "53d762e7-2a81-4622-9b3a-3b7de80374a8",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "多任务处理",
+    "description": null,
+    "sort_order": 36,
+    "is_active": true
+  },
+  {
+    "id": "c5317c6a-bc9a-48e9-a295-7fa0b57c31fb",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "资料整理",
+    "description": null,
+    "sort_order": 37,
+    "is_active": true
+  },
+  {
+    "id": "192c9424-311a-47bc-8321-75822c18f046",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "销售推广",
+    "description": null,
+    "sort_order": 38,
+    "is_active": true
+  },
+  {
+    "id": "50e626af-62a3-40e6-aeec-05e93d7fdfb9",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "财务规划",
+    "description": null,
+    "sort_order": 39,
+    "is_active": true
+  },
+  {
+    "id": "c4854290-2c07-4371-ac31-616b484b233a",
+    "category_id": "954d3242-c564-47f1-94ce-df9b8f530600",
+    "name": "战略规划",
+    "description": null,
+    "sort_order": 40,
+    "is_active": true
+  }
+]
